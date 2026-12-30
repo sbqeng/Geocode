@@ -1,6 +1,6 @@
 # Geolocation Utility
 
-This is a command-line utility to fetch geolocation data (latitude, longitude, and place details) from OpenWeather Geocoding API based on city/state or ZIP code input. Fully specified task for this program development you can find here using a [link](https://github.com/sbaqa/geolocation_program/blob/master/Coding_Project_SDET_Fetch.pdf)
+This is a command-line utility to fetch geolocation data (latitude, longitude, and place details) from the Open-Meteo Geocoding API based on city/state or ZIP code input. Fully specified task for this program development you can find here using a [link](https://github.com/sbaqa/geolocation_program/blob/master/Coding_Project_SDET_Fetch.pdf)
 
 ## Prerequisites
 - Python 3.7+
@@ -45,7 +45,8 @@ Example output:
 
 ## Notes
 - This utility only supports locations within the United States.
-- It uses the OpenWeather Geocoding API.
+- It uses the [Open-Meteo](https://open-meteo.com/) Geocoding API, which needs no key and is free for non-commercial use.
+- For a ZIP code, it returns the coordinates of its city.
 
 ## License
 This project is open-source and available under the MIT License.
