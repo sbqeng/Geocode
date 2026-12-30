@@ -25,6 +25,13 @@ This is a command-line utility to fetch geolocation data (latitude, longitude, a
    pip install -r requirements.txt
    ```
 
+4. **Set your OpenWeather key:**
+
+   Create a key on the [OpenWeather keys page](https://home.openweathermap.org/api_keys) and save it as an environment variable. Never write it in the code.
+   ```sh
+   export OPENWEATHER_API_KEY="your-key"  # On Windows use: setx OPENWEATHER_API_KEY "your-key", then open a new window
+   ```
+
 ## Usage
 Run the command with the `--locations` flag followed by city/state or ZIP codes:
 ```sh
@@ -42,6 +49,8 @@ Example output:
    ```sh
    pytest
    ```
+
+   `tests/test_geolocation.py` asks the real OpenWeather service, so it needs your key and the internet. `tests/test_config.py` needs neither.
 
 ## Notes
 - This utility only supports locations within the United States.
