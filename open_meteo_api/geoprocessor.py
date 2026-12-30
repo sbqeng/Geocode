@@ -1,4 +1,4 @@
-from openweather_api.geolocator import OpenWeatherAPI
+from open_meteo_api.geolocator import OpenMeteoAPI
 from typing import List, Dict, Any
 
 class GeoProcessor:
@@ -8,9 +8,9 @@ class GeoProcessor:
 
         for loc in locations:
             if loc.replace(",", "").replace(" ", "").isdigit():
-                result = OpenWeatherAPI.get_location_by_zip_code(loc)
+                result = OpenMeteoAPI.get_location_by_zip_code(loc)
             else:
-                result = OpenWeatherAPI.get_location_by_city_name(loc)
+                result = OpenMeteoAPI.get_location_by_city_name(loc)
             results.append(result)
 
         return results

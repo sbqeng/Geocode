@@ -1,4 +1,1 @@
-OPENWEATHER_API_HOSTS = {
-    "BASE_URL": "http://api.openweathermap.org/geo/1.0/",
-    "API_KEY": "your-openweather-api-key"
-}
+SEARCH_URL = "https://geocoding-api.open-meteo.com/v1/search"

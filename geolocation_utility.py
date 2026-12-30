@@ -1,5 +1,5 @@
 import argparse
-from openweather_api.geoprocessor import GeoProcessor
+from open_meteo_api.geoprocessor import GeoProcessor
 
 def activate_parsing():
     parser = argparse.ArgumentParser(description="Get geolocation data for given locations.")
