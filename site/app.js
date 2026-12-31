@@ -81,7 +81,7 @@ async function run(text) {
   if (!text.trim()) return;
   const mine = ++request;
   const ask = read(text);
-  $('q').value = text.trim().replace(/\s*\n\s*/g, '; ');
+  $('q').value = ask.kind === 'list' ? ask.places.join('; ') : text.trim();
   $('answer').textContent = 'Looking…';
   fromDevice = false;
   $('source').hidden = true;
@@ -307,10 +307,19 @@ renderOffline();
 
 /** The places in a CSV: the column named place, city, location or address if there is one, else whole lines. */
 export function fromCsv(text) {
-  const rows = text.replace(/^\ufeff/, '').split(/\r?\n/).filter((l) => l.trim()).map((l) => [...l.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map((m) => (m[1] !== undefined ? m[1].replace(/""/g, '"') : m[2]).trim()));
+  const cells = (line) => {
+    const out = [], next = /(?:"((?:[^"]|"")*)"|([^,]*))(,|$)/y; // one cell and the comma after it
+    let m;
+    do {
+      m = next.exec(line);
+      out.push((m[1] !== undefined ? m[1].replace(/""/g, '"') : m[2]).trim());
+    } while (m[3]);
+    return out;
+  };
+  const rows = text.replace(/^\ufeff/, '').split(/\r?\n/).filter((l) => l.trim()).map(cells);
   if (!rows.length) return [];
   const col = rows[0].findIndex((h) => /^(place|city|location|address|query)s?$/i.test(h));
-  return (col < 0 ? rows.map((r) => r.join(', ')) : rows.slice(1).map((r) => r[col] || '')).filter(Boolean);
+  return (col < 0 ? rows.map((r) => r.filter(Boolean).join(', ')) : rows.slice(1).map((r) => r[col] || '')).filter(Boolean);
 }
 
 const cell = (v) => {
