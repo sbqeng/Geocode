@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Find any place on Earth</title>
+<title>Mapoleo: find any place on Earth</title>
 <meta name="description" content="Turn any city, postal code, route or list into coordinates, and get the code to do the same in your app.">
 <!-- Leave empty when the API serves this page. Set it to the API's address when the page is hosted elsewhere,
      or to "none" for a page with no back end (tools/build_pages.py does that). -->
 <meta name="api-base" content="none">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232447ff'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffd60a'/%3E%3C/svg%3E">
+<meta property="og:title" content="Mapoleo: find any place on Earth">
+<meta property="og:description" content="Turn any city, route or list into coordinates, and get the code to do the same in your app.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='20' r='10' fill='%237c5cff'/%3E%3Cpath d='M2 15C6 13 9 3 16 3s10 10 14 12c-8 3-20 3-28 0Z' fill='%23171338'/%3E%3Ccircle cx='16' cy='10' r='2.4' fill='%23ff8a3d'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#eaf3ff">
 <script>
   // Sets the theme before anything is drawn, so that the page doesn't flash.
@@ -21,9 +23,12 @@
 <body>
 <main>
   <header>
+    <div class="bar">
+    <p class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle class="orb" cx="16" cy="20" r="10"/><path class="hat" d="M2 15C6 13 9 3 16 3s10 10 14 12c-8 3-20 3-28 0Z"/><circle class="badge" cx="16" cy="10" r="2.4"/></svg>Mapoleo</p>
     <div class="themes" role="group" aria-label="Theme">
       <button type="button" id="day-theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg>Day</button>
       <button type="button" id="night-theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></svg>Night</button>
+    </div>
     </div>
     <h1>Hold the world in one box</h1>
     <form id="search">
