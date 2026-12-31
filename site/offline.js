@@ -47,15 +47,15 @@ async function load() {
 }
 
 const problem = (message, code) => Object.assign(new Error(message), { code });
-/** The ZIP code list. It is read only when somebody types a ZIP code, and then kept for offline use too. */
+/** The ZIP code list. The offline copy has it; someone who switched offline on before the list existed gets it saved at their first ZIP search. */
 async function loadZips() {
   if (zips) return zips;
   const cache = supported() && (await caches.has(CACHE)) ? await caches.open(CACHE) : null;
   let res = cache && (await cache.match('zips.json', { ignoreVary: true }));
   if (!res) {
-    res = await fetch('zips.json');
-    if (!res.ok) throw problem('The ZIP code list didn’t load. Try again.', 'offline');
-    if (cache) await cache.put('zips.json', res.clone()); // offline mode was switched on before the list existed
+    res = await fetch('zips.json').catch(() => null); // null: no internet
+    if (!res?.ok) throw problem('The ZIP code list didn’t load. Check your internet and try again.', 'offline');
+    if (cache) await cache.put('zips.json', res.clone());
   }
   zips = await res.json();
   return zips;
