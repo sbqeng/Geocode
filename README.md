@@ -151,17 +151,17 @@ To deploy again without a merge, open **Actions > Deploy > Run workflow**.
 
 ## ⌨️ Command-line tool
 
-A small Python 3.7+ tool that looks up places in the United States with the [Open-Meteo](https://open-meteo.com/) Geocoding API. It needs no key and is free for non-commercial use.
+A small Python 3.9+ tool that looks up places in the United States with the [Open-Meteo](https://open-meteo.com/) Geocoding API. It needs no key and is free for non-commercial use.
 
 ```sh
 pip install -r requirements.txt
-python geolocation_utility.py --locations Madison, WI 10001
+python geolocation_utility.py --locations "Madison, WI" 10001
 pytest
 ```
 
-```json
-{"name": "Madison", "lat": 43.0731, "lon": -89.4012, "state": "Wisconsin"}
-{"zip": "10001", "lat": 40.7128, "lon": -74.0060, "city": "New York"}
+```text
+{'name': 'Madison', 'lat': 43.07305, 'lon': -89.40123, 'country': 'US', 'state': 'Wisconsin'}
+{'zip': '10001', 'name': 'New York', 'lat': 40.71427, 'lon': -74.00597, 'country': 'US', 'state': 'New York'}
 ```
 
 For a ZIP code, it returns the coordinates of its city.
