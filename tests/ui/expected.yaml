@@ -39,3 +39,5 @@ csv:
   - { what: rows that start with an empty cell, content: "id,city\n,Paris\n2,Oslo\n", see: 'Paris; Oslo' }
   - { what: a comma inside quotes, content: "city,note\n\"Springfield, IL\",home\n", see: 'Springfield, IL' }
   - { what: no header row, content: "Berlin\nCairo\n", see: 'Berlin; Cairo' }
+messages:
+  zipListMissing: The ZIP code list didn’t load. Check your internet and try again.

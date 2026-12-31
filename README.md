@@ -74,7 +74,7 @@ flowchart LR
   subgraph B[Your browser]
     UI[Page and search box] --> S[City search]
     UI --> Globe[Globe]
-    S --> C[(cities.json)]
+    S --> C[(cities.json, zips.json)]
     SW[Offline cache] -.-> C
   end
   D[Your own app] -->|reads data/XX.json| H
@@ -163,7 +163,7 @@ On the 1st of every month, GitHub fetches the US ZIP codes from GeoNames. When t
 
 ## ⚠️ Good to know
 
-- The website finds cities and towns of 15,000 people or more. It also finds US ZIP codes. It does not find other postal codes or small places.
+- The website finds cities and towns of 15,000 people or more. It also finds US ZIP codes (in 10001-1234, only the first five digits count), and shows the time of the nearest city, which can be an hour off near a time zone border. It does not find other postal codes or small places.
 - This is a free, non-commercial test version.
 
 ## 📜 Credits and license
