@@ -1,0 +1,7 @@
+{
+"country": "SM",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "San Marino", "state": null, "lat": 43.9367, "lon": 12.4464, "timezone": "Europe/San_Marino"}
+]
+}

@@ -1,0 +1,7 @@
+{
+"country": "AS",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Pago Pago", "state": null, "lat": -14.2781, "lon": -170.7025, "timezone": "Pacific/Pago_Pago"}
+]
+}

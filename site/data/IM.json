@@ -1,0 +1,7 @@
+{
+"country": "IM",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Douglas", "state": null, "lat": 54.15, "lon": -4.4833, "timezone": "Europe/Isle_of_Man"}
+]
+}

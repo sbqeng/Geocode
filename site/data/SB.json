@@ -1,0 +1,13 @@
+{
+"country": "SB",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Honiara", "state": null, "lat": -9.4333, "lon": 159.95, "timezone": "Pacific/Guadalcanal"},
+{"name": "Panatina", "state": null, "lat": -9.4322, "lon": 160.0061, "timezone": "Pacific/Guadalcanal"},
+{"name": "Nggosi", "state": null, "lat": -9.4306, "lon": 159.921, "timezone": "Pacific/Guadalcanal"},
+{"name": "Tandai", "state": null, "lat": -9.4467, "lon": 159.9455, "timezone": "Pacific/Guadalcanal"},
+{"name": "Kola'a", "state": null, "lat": -9.4411, "lon": 159.97, "timezone": "Pacific/Guadalcanal"},
+{"name": "Vura", "state": null, "lat": -9.442, "lon": 159.9888, "timezone": "Pacific/Guadalcanal"},
+{"name": "Malango", "state": null, "lat": -9.425, "lon": 160.0533, "timezone": "Pacific/Guadalcanal"}
+]
+}

@@ -1,0 +1,7 @@
+{
+"country": "SC",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Victoria", "state": null, "lat": -4.62, "lon": 55.455, "timezone": "Indian/Mahe"}
+]
+}

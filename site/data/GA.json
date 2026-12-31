@@ -1,0 +1,21 @@
+{
+"country": "GA",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Libreville", "state": null, "lat": 0.3924, "lon": 9.4536, "timezone": "Africa/Libreville"},
+{"name": "Port-Gentil", "state": null, "lat": -0.7193, "lon": 8.7815, "timezone": "Africa/Libreville"},
+{"name": "Franceville", "state": null, "lat": -1.6333, "lon": 13.5836, "timezone": "Africa/Libreville"},
+{"name": "Owendo", "state": null, "lat": 0.2912, "lon": 9.5046, "timezone": "Africa/Libreville"},
+{"name": "Oyem", "state": null, "lat": 1.5995, "lon": 11.5793, "timezone": "Africa/Libreville"},
+{"name": "Moanda", "state": null, "lat": -1.5665, "lon": 13.1987, "timezone": "Africa/Libreville"},
+{"name": "Ntoum", "state": null, "lat": 0.3905, "lon": 9.761, "timezone": "Africa/Libreville"},
+{"name": "Lambaréné", "state": null, "lat": -0.7001, "lon": 10.2406, "timezone": "Africa/Libreville"},
+{"name": "Mouila", "state": null, "lat": -1.8685, "lon": 11.0559, "timezone": "Africa/Libreville"},
+{"name": "Akanda", "state": null, "lat": 0.6073, "lon": 9.3293, "timezone": "Africa/Libreville"},
+{"name": "Tchibanga", "state": null, "lat": -2.9332, "lon": 10.9818, "timezone": "Africa/Libreville"},
+{"name": "Bitam", "state": null, "lat": 2.076, "lon": 11.5007, "timezone": "Africa/Libreville"},
+{"name": "Koulamoutou", "state": null, "lat": -1.1367, "lon": 12.464, "timezone": "Africa/Libreville"},
+{"name": "Oyam", "state": null, "lat": -0.2, "lon": 10.6833, "timezone": "Africa/Libreville"},
+{"name": "Makokou", "state": null, "lat": 0.5738, "lon": 12.8642, "timezone": "Africa/Libreville"}
+]
+}

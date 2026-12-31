@@ -1,0 +1,7 @@
+{
+"country": "CX",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Flying Fish Cove", "state": null, "lat": -10.4217, "lon": 105.6791, "timezone": "Indian/Christmas"}
+]
+}

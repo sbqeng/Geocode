@@ -1,0 +1,12 @@
+{
+"country": "IS",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Reykjavík", "state": null, "lat": 64.1355, "lon": -21.8954, "timezone": "Atlantic/Reykjavik"},
+{"name": "Kópavogur", "state": null, "lat": 64.1123, "lon": -21.913, "timezone": "Atlantic/Reykjavik"},
+{"name": "Hafnarfjörður", "state": null, "lat": 64.0671, "lon": -21.9377, "timezone": "Atlantic/Reykjavik"},
+{"name": "Reykjanesbær", "state": null, "lat": 63.9981, "lon": -22.5611, "timezone": "Atlantic/Reykjavik"},
+{"name": "Akureyri", "state": null, "lat": 65.6835, "lon": -18.0878, "timezone": "Atlantic/Reykjavik"},
+{"name": "Keflavík", "state": null, "lat": 64.0049, "lon": -22.5624, "timezone": "Atlantic/Reykjavik"}
+]
+}

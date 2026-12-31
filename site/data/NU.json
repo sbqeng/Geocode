@@ -1,0 +1,7 @@
+{
+"country": "NU",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Alofi", "state": null, "lat": -19.0529, "lon": -169.9196, "timezone": "Pacific/Niue"}
+]
+}

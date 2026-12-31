@@ -1,0 +1,7 @@
+{
+"country": "SX",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Philipsburg", "state": null, "lat": 18.026, "lon": -63.0458, "timezone": "America/Lower_Princes"}
+]
+}

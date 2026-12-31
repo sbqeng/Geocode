@@ -1,0 +1,13 @@
+{
+"country": "ER",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Asmara", "state": null, "lat": 15.3381, "lon": 38.9318, "timezone": "Africa/Asmara"},
+{"name": "Keren", "state": null, "lat": 15.7779, "lon": 38.4511, "timezone": "Africa/Asmara"},
+{"name": "Himora", "state": null, "lat": 14.3043, "lon": 36.606, "timezone": "Africa/Asmara"},
+{"name": "Massawa", "state": null, "lat": 15.6081, "lon": 39.4746, "timezone": "Africa/Asmara"},
+{"name": "Assab", "state": null, "lat": 13.0092, "lon": 42.7394, "timezone": "Africa/Asmara"},
+{"name": "Mendefera", "state": null, "lat": 14.8872, "lon": 38.8153, "timezone": "Africa/Asmara"},
+{"name": "Barentu", "state": null, "lat": 15.1058, "lon": 37.5907, "timezone": "Africa/Asmara"}
+]
+}

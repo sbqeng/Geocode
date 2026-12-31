@@ -1,0 +1,12 @@
+{
+"country": "GU",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Dededo Village", "state": null, "lat": 13.5178, "lon": 144.8391, "timezone": "Pacific/Guam"},
+{"name": "Yigo Village", "state": null, "lat": 13.536, "lon": 144.8886, "timezone": "Pacific/Guam"},
+{"name": "Tamuning-Tumon-Harmon Village", "state": null, "lat": 13.4877, "lon": 144.7814, "timezone": "Pacific/Guam"},
+{"name": "Tamuning", "state": null, "lat": 13.4875, "lon": 144.7814, "timezone": "Pacific/Guam"},
+{"name": "Mangilao Village", "state": null, "lat": 13.4476, "lon": 144.8011, "timezone": "Pacific/Guam"},
+{"name": "Hagåtña", "state": null, "lat": 13.4757, "lon": 144.7489, "timezone": "Pacific/Guam"}
+]
+}

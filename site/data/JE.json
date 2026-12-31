@@ -1,0 +1,7 @@
+{
+"country": "JE",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Saint Helier", "state": null, "lat": 49.188, "lon": -2.1049, "timezone": "Europe/Jersey"}
+]
+}

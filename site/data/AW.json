@@ -1,0 +1,10 @@
+{
+"country": "AW",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Oranjestad", "state": null, "lat": 12.524, "lon": -70.027, "timezone": "America/Aruba"},
+{"name": "Noord", "state": null, "lat": 12.566, "lon": -70.032, "timezone": "America/Aruba"},
+{"name": "Tanki Leendert", "state": null, "lat": 12.5391, "lon": -70.02, "timezone": "America/Aruba"},
+{"name": "Santa Cruz", "state": null, "lat": 12.5095, "lon": -69.9809, "timezone": "America/Aruba"}
+]
+}

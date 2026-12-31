@@ -1,0 +1,21 @@
+{
+"country": "GW",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Bissau", "state": null, "lat": 11.8636, "lon": -15.5977, "timezone": "Africa/Bissau"},
+{"name": "Bairro Militar", "state": null, "lat": 11.8746, "lon": -15.6158, "timezone": "Africa/Bissau"},
+{"name": "Gabú", "state": null, "lat": 12.28, "lon": -14.2222, "timezone": "Africa/Bissau"},
+{"name": "Contumo", "state": null, "lat": 11.85, "lon": -15.6167, "timezone": "Africa/Bissau"},
+{"name": "Reino de Bandim", "state": null, "lat": 11.85, "lon": -15.6, "timezone": "Africa/Bissau"},
+{"name": "Missira", "state": null, "lat": 11.8614, "lon": -15.6068, "timezone": "Africa/Bissau"},
+{"name": "Bafatá", "state": null, "lat": 12.1658, "lon": -14.6617, "timezone": "Africa/Bissau"},
+{"name": "Reino de Antula", "state": null, "lat": 11.9, "lon": -15.5833, "timezone": "Africa/Bissau"},
+{"name": "Quelele", "state": null, "lat": 11.8667, "lon": -15.6333, "timezone": "Africa/Bissau"},
+{"name": "Plaque", "state": null, "lat": 11.8833, "lon": -15.6167, "timezone": "Africa/Bissau"},
+{"name": "Luanda", "state": null, "lat": 11.8787, "lon": -15.6005, "timezone": "Africa/Bissau"},
+{"name": "Sintra-Nema", "state": null, "lat": 11.8624, "lon": -15.5974, "timezone": "Africa/Bissau"},
+{"name": "Xitole", "state": null, "lat": 11.7333, "lon": -14.8167, "timezone": "Africa/Bissau"},
+{"name": "Belem", "state": null, "lat": 11.8534, "lon": -15.603, "timezone": "Africa/Bissau"},
+{"name": "Santa-Luzia", "state": null, "lat": 11.888, "lon": -15.59, "timezone": "Africa/Bissau"}
+]
+}
