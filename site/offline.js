@@ -3,10 +3,11 @@
 import { bearing, km, land } from './geo.js';
 
 const CACHE = 'offline-v1'; // the same name as in sw.js
-const FILES = ['./', 'style.css', 'app.js', 'geo.js', 'globe.js', 'offline.js', 'cities.json', 'fonts/plus-jakarta-sans-latin-wght-normal.woff2', 'fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2', 'fonts/jetbrains-mono-latin-wght-normal.woff2'];
+const FILES = ['./', 'style.css', 'app.js', 'geo.js', 'globe.js', 'offline.js', 'cities.json', 'zips.json', 'fonts/plus-jakarta-sans-latin-wght-normal.woff2', 'fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2', 'fonts/jetbrains-mono-latin-wght-normal.woff2'];
 const NEAR_KM = 50;
 const CLOSE_KM = 10;
 let cities = null;
+let zips = null;
 
 /** False where browsers don't allow this: old ones, and pages that are not on https. */
 export const supported = () => 'serviceWorker' in navigator && 'caches' in window;
@@ -25,6 +26,7 @@ export async function turnOn() {
 
 export async function turnOff() {
   cities = null;
+  zips = null;
   for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
   await caches.delete(CACHE);
 }
@@ -45,10 +47,36 @@ async function load() {
 }
 
 const problem = (message, code) => Object.assign(new Error(message), { code });
+/** The ZIP code list. It is read only when somebody types a ZIP code, and then kept for offline use too. */
+async function loadZips() {
+  if (zips) return zips;
+  const cache = supported() && (await caches.has(CACHE)) ? await caches.open(CACHE) : null;
+  let res = cache && (await cache.match('zips.json', { ignoreVary: true }));
+  if (!res) {
+    res = await fetch('zips.json');
+    if (!res.ok) throw problem('The ZIP code list didn’t load. Try again.', 'offline');
+    if (cache) await cache.put('zips.json', res.clone()); // offline mode was switched on before the list existed
+  }
+  zips = await res.json();
+  return zips;
+}
+
+/** The place of a US ZIP code. The list has no time zones, so it takes the one of the nearest US city. */
+async function findZip(zip) {
+  const found = (await loadZips())[zip];
+  if (!found) return [];
+  const [name, state, lat, lon] = found;
+  const nearest = (await load()).filter((c) => c.place.country === 'US')
+    .reduce((best, c) => (km({ lat, lon }, c.place) < km({ lat, lon }, best.place) ? c : best));
+  return [{ name, state, country: 'US', lat, lon, zip, timezone: nearest.place.timezone }];
+}
+
 const STATES = { al: 'alabama', ak: 'alaska', az: 'arizona', ar: 'arkansas', ca: 'california', co: 'colorado', ct: 'connecticut', de: 'delaware', fl: 'florida', ga: 'georgia', hi: 'hawaii', id: 'idaho', il: 'illinois', in: 'indiana', ia: 'iowa', ks: 'kansas', ky: 'kentucky', la: 'louisiana', me: 'maine', md: 'maryland', ma: 'massachusetts', mi: 'michigan', mn: 'minnesota', ms: 'mississippi', mo: 'missouri', mt: 'montana', ne: 'nebraska', nv: 'nevada', nh: 'new hampshire', nj: 'new jersey', nm: 'new mexico', ny: 'new york', nc: 'north carolina', nd: 'north dakota', oh: 'ohio', ok: 'oklahoma', or: 'oregon', pa: 'pennsylvania', ri: 'rhode island', sc: 'south carolina', sd: 'south dakota', tn: 'tennessee', tx: 'texas', ut: 'utah', vt: 'vermont', va: 'virginia', wa: 'washington', wv: 'west virginia', wi: 'wisconsin', wy: 'wyoming', dc: 'district of columbia' };
 
 async function find(query) {
-  if (/\d/.test(query)) throw problem(document.querySelector('meta[name=api-base]').content === 'none' ? 'Postal codes aren’t in this free version. Try a city.' : 'Postal codes need the internet.', 'offline');
+  const zip = query.trim().match(/^(\d{5})(-\d{4})?$/);
+  if (zip) return findZip(zip[1]);
+  if (/\d/.test(query)) throw problem('Only US ZIP codes work, such as 10001. Or try a city.', 'not_found');
   const [name, ...rest] = query.split(',').map(fold);
   const fits = (p) => rest.every((w) => !w || [p.country, land(p.country), p.state].some((v) => v && fold(v) === w) || (p.state && fold(p.state) === STATES[w]) || (w === 'uk' && p.country === 'GB') || (w === 'usa' && p.country === 'US'));
   const all = await load();

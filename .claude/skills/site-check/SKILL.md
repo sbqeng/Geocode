@@ -15,7 +15,7 @@ node .claude/skills/site-check/check.mjs http://localhost:8000/
 node .claude/skills/site-check/check.mjs https://mapoleo.pages.dev/   # the live website, after a merge
 ```
 
-On a computer and on a phone, it tries a city, a route, a point, a list, an unknown city and a postal code. It also tries the night theme and a search without internet. It prints one line per check and ends with an error when one fails.
+On a computer and on a phone, it tries a city, a route, a point, a list, an unknown city, a US ZIP code and a foreign postal code. It also tries the night theme and, on the computer, a search without internet. It prints one line per check and ends with an error when one fails.
 
 ## 2. Look at it
 

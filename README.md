@@ -15,6 +15,7 @@ Type a city, a route, coordinates or a list, and see it on a spinning glass glob
 
 | Type this | You get |
 |---|---|
+| `10001` | The place of a US ZIP code |
 | `Madison` | Coordinates, local time, sunrise and sunset |
 | `Dubai to Tokyo` | A route on the globe and the distance |
 | `64.15, -21.94` | The nearest city to that point |
@@ -116,7 +117,7 @@ The page shows the same request in curl, Python, JavaScript, Java, C#, C, C++, G
 | `docs/` | Pictures for this README |
 | `.github/workflows/` | Automatic deployment and review |
 | `CLAUDE.md`, `.claude/skills/` | The rules of this project, and step-by-step guides for Claude Code |
-| `open_meteo_api/`, `system/`, `tests/` | The command-line tool and its tests |
+| `tools/` | The script that builds the ZIP code list |
 
 ## 🚀 Run and publish
 
@@ -149,26 +150,13 @@ To deploy again without a merge, open **Actions > Deploy > Run workflow**.
 
 </details>
 
-## ⌨️ Command-line tool
+## 🔄 ZIP codes stay fresh
 
-A small Python 3.9+ tool that looks up cities by name, and US places by ZIP code, with the [Open-Meteo](https://open-meteo.com/) Geocoding API. It needs no key and is free for non-commercial use.
-
-```sh
-pip install -r requirements.txt
-python geolocation_utility.py --locations "Madison, WI" 10001
-pytest
-```
-
-```text
-{'name': 'Madison', 'lat': 43.07305, 'lon': -89.40123, 'country': 'US', 'state': 'Wisconsin'}
-{'zip': '10001', 'name': 'New York', 'lat': 40.71427, 'lon': -74.00597, 'country': 'US', 'state': 'New York'}
-```
-
-For a ZIP code, it returns the coordinates of its city.
+On the 1st of every month, GitHub fetches the US ZIP codes from GeoNames. When the list changed, it opens a pull request; merging it publishes the new list.
 
 ## ⚠️ Good to know
 
-- The website finds cities and towns of 15,000 people or more. It does not find postal codes or small places.
+- The website finds cities and towns of 15,000 people or more. It also finds US ZIP codes. It does not find other postal codes or small places.
 - This is a free, non-commercial test version.
 
 ## 📜 Credits and license

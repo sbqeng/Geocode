@@ -1,6 +1,6 @@
 ---
 name: write-tests
-description: Add, change, run or debug tests for Mapoleo (the website in site/ and the Python command-line tool). Use when a feature or bug fix needs a test, when a test fails, or when asked what is covered.
+description: Add, change, run or debug tests for Mapoleo (the website in site/). Use when a feature or bug fix needs a test, when a test fails, or when asked what is covered.
 ---
 
 # Write and run tests
@@ -9,7 +9,6 @@ The rules are in `CLAUDE.md`, "Rules for tests". Read them first. This page says
 
 ## What exists today
 
-- The command-line tool has tests in `tests/` (pytest). They ask the real Open-Meteo service.
 - The website has no saved tests yet. The `site-check` skill has a script that tries the main searches in a real browser. It is a quick check, not a replacement for tests.
 
 ## Which kind of test
@@ -20,7 +19,6 @@ Take the first one that can catch the problem. It is the fastest.
 | --- | --- | --- |
 | Is it a calculation in `geo.js`, with no page needed? | Unit, with Node's own test runner | `tests/unit/*.test.mjs` |
 | Does a visitor have to see, click or type something? | Browser, with Playwright | `tests/ui/*.spec.ts` |
-| Is it about the command-line tool? | Python | `tests/test_*.py` |
 
 Unit tests need no packages:
 
@@ -37,7 +35,6 @@ test('a point south of the equator is marked with S', () => {
 
 ```bash
 node --test tests/unit/*.test.mjs
-python -m pytest
 ```
 
 The first browser test also needs Playwright, a page object and a job on GitHub. That is a change of its own: agree on it with the owner first. Build it like the tests of [the owner's website](https://github.com/sbqeng/sbqeng.github.io/blob/master/CLAUDE.md): `test.step` blocks that call actions, selectors in page objects, values in YAML.
@@ -54,8 +51,6 @@ The first browser test also needs Playwright, a page object and a job on GitHub.
 | What you see | Likely cause |
 | --- | --- |
 | An old version of the page | "Works with no signal" was on, so the browser answers from its saved copy. Use a fresh browser profile |
-| A Python test finds another place | Open-Meteo changed its data. Check the answer by hand before you change the expected value |
-| A Python test fails without internet | Expected: these tests need it |
 | The time or the sun differs from the expected value | The page uses the real clock. Use Playwright's fake clock (`page.clock`), never real waiting |
 
 Never skip, delete or loosen a test to get green.

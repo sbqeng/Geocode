@@ -11,7 +11,9 @@ const SEARCHES = [
   ['64.15, -21.94', 'Reykjavík, Iceland'],
   ['Berlin; Cairo; Lagos', '3 of 3 places found'],
   ['Nowhereville', 'No place found for “Nowhereville”.'],
-  ['10001', 'Postal codes aren’t in this free version. Try a city.'],
+  ['10001', 'New York, New York, United States'],
+  ['00000', 'No place found for “00000”.'],
+  ['SW1A 1AA', 'Only US ZIP codes work, such as 10001. Or try a city.'],
 ];
 const SCREENS = { computer: { viewport: { width: 1360, height: 960 } }, phone: devices['iPhone 13'] };
 
@@ -41,6 +43,7 @@ async function checkOffline(context, page) {
   await context.setOffline(true);
   await page.reload();
   report('computer: search without internet', await search(page, 'Cairo'), 'Cairo, Egypt');
+  report('computer: ZIP code without internet', await search(page, '10001'), 'New York, New York, United States');
 }
 
 /** Runs every check on one screen size. */
