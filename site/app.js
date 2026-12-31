@@ -287,7 +287,7 @@ async function renderOffline(busy, note) {
   $('offline').disabled = busy || !offline.supported();
   $('offline-text').textContent = note || (!offline.supported() ? 'This needs a secure address (https) and an up-to-date browser.'
     : on ? 'Saved. You can now search 34,000 cities and towns on this device, with no internet.'
-      : 'Switch on to save 34,000 cities and towns to this device (about 2 MB). Then search them with no internet.');
+      : 'Switch on to save 34,000 cities and towns to this device (about 3 MB). Then search them with no internet.');
 }
 $('offline').onclick = async () => {
   const on = await offline.isOn();
@@ -361,7 +361,7 @@ renderCode();
 renderList();
 setInterval(() => { renderClock(); globe.draw(); }, 20000);
 setTheme(stored('theme'));
-if (STATIC) note('Free test version. It finds 34,000 cities and towns of 15,000 people or more, but not postal codes or smaller places.');
+if (STATIC) note('Free test version. It finds 34,000 cities and towns of 15,000 people or more, plus US ZIP codes. Other postal codes and smaller places are not included.');
 else call('/health').then((h) => { if (h.demo) note('Demo with sample places. Not connected to live data.'); }).catch(() => {});
 document.fonts?.ready.then(globe.draw);
 run(EXAMPLES[0]);

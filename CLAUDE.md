@@ -6,7 +6,6 @@ Guide for anyone (human or AI) changing this repository. Keep it short and true;
 
 Mapoleo: type a city, a route, coordinates or a list, and see it on a spinning globe. Live at <https://mapoleo.pages.dev>.
 The website is a set of plain files with no server and no build step. All searching happens in the visitor's browser.
-The repository also holds a small Python command-line tool, which is separate from the website.
 
 ## Where things are
 
@@ -18,9 +17,10 @@ The repository also holds a small Python command-line tool, which is separate fr
 | `site/globe.js` | Draws the globe. It has its own colours for day and night |
 | `site/offline.js`, `site/sw.js` | The city search, and the copy that is kept on the device when "Works with no signal" is on |
 | `site/cities.json`, `site/data/` | City data made from GeoNames. The script that made it is not in this repository, so never edit these files by hand |
+| `site/zips.json`, `tools/build_zips.py` | US ZIP codes from GeoNames, and the script that makes the file. Never edit the file by hand |
 | `docs/` | Pictures for the README |
-| `geolocation_utility.py`, `open_meteo_api/`, `system/`, `tests/` | The command-line tool and its tests |
 | `.github/workflows/deploy.yml` | Publishes `site/` to Cloudflare after a merge into `master`, then compares the live files |
+| `.github/workflows/zip-codes.yml` | Once a month, opens a pull request when GeoNames changed the US ZIP codes |
 | `.github/workflows/claude-review.yml` | Claude reviews every pull request from a branch of this repository that is not a draft |
 | `.claude/skills/` | Step-by-step guides that Claude Code loads when they fit (see the end of this file) |
 
@@ -28,8 +28,6 @@ The repository also holds a small Python command-line tool, which is separate fr
 
 ```bash
 python3 -m http.server 8000 --directory site   # the website on this computer, http://localhost:8000
-pip install -r requirements.txt                # once, for the command-line tool
-python -m pytest                               # its tests; they ask the real Open-Meteo service, so they need the internet
 ```
 
 ## Things that break easily
@@ -44,7 +42,7 @@ python -m pytest                               # its tests; they ask the real Op
 ## Rules for the content
 
 - Plain, short English that makes sense to people who do not write code.
-- Say only what is true today: the website finds cities and towns of 15,000 people or more, and no postal codes.
+- Say only what is true today: the website finds cities and towns of 15,000 people or more, plus US ZIP codes. No other postal codes.
 - An error message says what happened and what to do next.
 - No keys, tokens or private email addresses in the code. A key once got into this repository, and its history had to be rewritten. Secrets live in the repository settings on GitHub.
 
@@ -64,7 +62,7 @@ python -m pytest                               # its tests; they ask the real Op
 A test reads like a page of a book: anyone can follow it without knowing how the page is built.
 
 - Every bug fix gets a test that fails without the fix. Name the test after the behaviour, not the code.
-- Test good cases, bad cases (an unknown city, a postal code) and edge cases (an empty list, 50 and 51 places).
+- Test good cases, bad cases (an unknown city, a foreign postal code) and edge cases (an empty list, 50 and 51 places).
 - No `if`, `try`, loops or calculations inside a test. A repeated test takes its values from a list.
 - Expected texts and numbers live in a data file, not in the test. Selectors live in a page object.
 - No test depends on another test. Tests of the website need no internet.

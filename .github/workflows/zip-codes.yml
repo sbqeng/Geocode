@@ -1,0 +1,45 @@
+# Once a month, fetches GeoNames' US ZIP codes and opens a pull request when the list changed.
+# Needs "Allow GitHub Actions to create and approve pull requests" under Settings > Actions > General.
+name: ZIP codes
+
+on:
+  schedule:
+    - cron: "17 5 1 * *" # the 1st of every month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: zip-codes
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BRANCH: zip-codes-update
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build the list from today's download
+        run: |
+          curl -sSfL --retry 3 -o "$RUNNER_TEMP/US.zip" https://download.geonames.org/export/zip/US.zip
+          python3 tools/build_zips.py "$RUNNER_TEMP/US.zip"
+
+      - name: Open a pull request if it changed
+        run: |
+          if git diff --quiet -- site/zips.json; then
+            echo "The ZIP codes are up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git commit -m "Update the US ZIP codes from GeoNames" site/zips.json
+          git push --force origin "$BRANCH"
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --head "$BRANCH" --title "Update the US ZIP codes" \
+              --body "GeoNames changed its US ZIP code list. Merging publishes it on the website."
+          fi
