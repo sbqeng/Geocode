@@ -1,0 +1,9 @@
+{
+"country": "NC",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Nouméa", "state": null, "lat": -22.2741, "lon": 166.4488, "timezone": "Pacific/Noumea"},
+{"name": "Mont-Dore", "state": null, "lat": -22.2626, "lon": 166.5662, "timezone": "Pacific/Noumea"},
+{"name": "Dumbéa", "state": null, "lat": -22.1576, "lon": 166.4572, "timezone": "Pacific/Noumea"}
+]
+}

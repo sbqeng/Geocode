@@ -1,0 +1,9 @@
+{
+"country": "LU",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Luxembourg", "state": null, "lat": 49.6098, "lon": 6.1327, "timezone": "Europe/Luxembourg"},
+{"name": "Esch-sur-Alzette", "state": null, "lat": 49.4958, "lon": 5.9806, "timezone": "Europe/Luxembourg"},
+{"name": "Dudelange", "state": null, "lat": 49.4806, "lon": 6.0875, "timezone": "Europe/Luxembourg"}
+]
+}

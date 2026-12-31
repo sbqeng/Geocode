@@ -1,0 +1,9 @@
+{
+"country": "GY",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Georgetown", "state": null, "lat": 6.8045, "lon": -58.1553, "timezone": "America/Guyana"},
+{"name": "Linden", "state": null, "lat": 6.0081, "lon": -58.3072, "timezone": "America/Guyana"},
+{"name": "New Amsterdam", "state": null, "lat": 6.2492, "lon": -57.5158, "timezone": "America/Guyana"}
+]
+}

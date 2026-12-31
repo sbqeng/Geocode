@@ -1,0 +1,7 @@
+{
+"country": "KI",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Tarawa", "state": null, "lat": 1.3278, "lon": 172.977, "timezone": "Pacific/Tarawa"}
+]
+}

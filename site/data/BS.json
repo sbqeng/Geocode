@@ -1,0 +1,10 @@
+{
+"country": "BS",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Nassau", "state": null, "lat": 25.0582, "lon": -77.3431, "timezone": "America/Nassau"},
+{"name": "Lucaya", "state": null, "lat": 26.5333, "lon": -78.6667, "timezone": "America/Nassau"},
+{"name": "Freeport", "state": null, "lat": 26.5333, "lon": -78.7, "timezone": "America/Nassau"},
+{"name": "Killarney", "state": null, "lat": 25.05, "lon": -77.4167, "timezone": "America/Nassau"}
+]
+}

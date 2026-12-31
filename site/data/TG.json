@@ -1,0 +1,26 @@
+{
+"country": "TG",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Lomé", "state": null, "lat": 6.1287, "lon": 1.2215, "timezone": "Africa/Lome"},
+{"name": "Sokodé", "state": null, "lat": 8.9833, "lon": 1.1333, "timezone": "Africa/Lome"},
+{"name": "Kara", "state": null, "lat": 9.5511, "lon": 1.1861, "timezone": "Africa/Lome"},
+{"name": "Atakpamé", "state": null, "lat": 7.5333, "lon": 1.1333, "timezone": "Africa/Lome"},
+{"name": "Kpalimé", "state": null, "lat": 6.9, "lon": 0.6333, "timezone": "Africa/Lome"},
+{"name": "Bassar", "state": null, "lat": 9.2502, "lon": 0.7821, "timezone": "Africa/Lome"},
+{"name": "Dapaong", "state": null, "lat": 10.8622, "lon": 0.2076, "timezone": "Africa/Lome"},
+{"name": "Tsévié", "state": null, "lat": 6.4261, "lon": 1.2133, "timezone": "Africa/Lome"},
+{"name": "Aného", "state": null, "lat": 6.228, "lon": 1.5919, "timezone": "Africa/Lome"},
+{"name": "Mango", "state": null, "lat": 10.3592, "lon": 0.4708, "timezone": "Africa/Lome"},
+{"name": "Anié", "state": null, "lat": 7.75, "lon": 1.2, "timezone": "Africa/Lome"},
+{"name": "Notsé", "state": null, "lat": 6.95, "lon": 1.1667, "timezone": "Africa/Lome"},
+{"name": "Sinkassé", "state": null, "lat": 11.1039, "lon": 0.0094, "timezone": "Africa/Lome"},
+{"name": "Tchamba", "state": null, "lat": 9.0333, "lon": 1.4167, "timezone": "Africa/Lome"},
+{"name": "Sotouboua", "state": null, "lat": 8.5634, "lon": 0.984, "timezone": "Africa/Lome"},
+{"name": "Badou", "state": null, "lat": 7.5833, "lon": 0.6, "timezone": "Africa/Lome"},
+{"name": "Niamtougou", "state": null, "lat": 9.7681, "lon": 1.1053, "timezone": "Africa/Lome"},
+{"name": "Bafilo", "state": null, "lat": 9.35, "lon": 1.2667, "timezone": "Africa/Lome"},
+{"name": "Tabligbo", "state": null, "lat": 6.5833, "lon": 1.5, "timezone": "Africa/Lome"},
+{"name": "Vogan", "state": null, "lat": 6.3333, "lon": 1.5333, "timezone": "Africa/Lome"}
+]
+}

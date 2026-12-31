@@ -1,0 +1,9 @@
+{
+"country": "PF",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Faaa", "state": null, "lat": -17.5593, "lon": -149.6035, "timezone": "Pacific/Tahiti"},
+{"name": "Papeete", "state": null, "lat": -17.5347, "lon": -149.5684, "timezone": "Pacific/Tahiti"},
+{"name": "Punaauia", "state": null, "lat": -17.6333, "lon": -149.6, "timezone": "Pacific/Tahiti"}
+]
+}

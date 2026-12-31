@@ -1,0 +1,19 @@
+{
+"country": "JM",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Kingston", "state": null, "lat": 17.997, "lon": -76.7936, "timezone": "America/Jamaica"},
+{"name": "New Kingston", "state": null, "lat": 18.0075, "lon": -76.7832, "timezone": "America/Jamaica"},
+{"name": "Spanish Town", "state": null, "lat": 17.9911, "lon": -76.9574, "timezone": "America/Jamaica"},
+{"name": "Portmore", "state": null, "lat": 17.971, "lon": -76.8869, "timezone": "America/Jamaica"},
+{"name": "Montego Bay", "state": null, "lat": 18.4712, "lon": -77.9188, "timezone": "America/Jamaica"},
+{"name": "Mandeville", "state": null, "lat": 18.0417, "lon": -77.5071, "timezone": "America/Jamaica"},
+{"name": "May Pen", "state": null, "lat": 17.9645, "lon": -77.2451, "timezone": "America/Jamaica"},
+{"name": "Ocho Rios", "state": null, "lat": 18.4076, "lon": -77.1031, "timezone": "America/Jamaica"},
+{"name": "Old Harbour", "state": null, "lat": 17.9414, "lon": -77.109, "timezone": "America/Jamaica"},
+{"name": "Linstead", "state": null, "lat": 18.1368, "lon": -77.0317, "timezone": "America/Jamaica"},
+{"name": "Half Way Tree", "state": null, "lat": 18.0125, "lon": -76.7993, "timezone": "America/Jamaica"},
+{"name": "Barrett Town", "state": null, "lat": 18.5149, "lon": -77.8018, "timezone": "America/Jamaica"},
+{"name": "Savanna-la-Mar", "state": null, "lat": 18.2189, "lon": -78.1332, "timezone": "America/Jamaica"}
+]
+}

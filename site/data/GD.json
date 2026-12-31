@@ -1,0 +1,7 @@
+{
+"country": "GD",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Saint George's", "state": null, "lat": 12.0529, "lon": -61.7523, "timezone": "America/Grenada"}
+]
+}

@@ -1,0 +1,7 @@
+{
+"country": "GL",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Nuuk", "state": null, "lat": 64.1835, "lon": -51.7216, "timezone": "America/Nuuk"}
+]
+}

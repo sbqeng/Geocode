@@ -1,0 +1,27 @@
+{
+"country": "PR",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "San Juan", "state": null, "lat": 18.4663, "lon": -66.1057, "timezone": "America/Puerto_Rico"},
+{"name": "Bayamón", "state": null, "lat": 18.3986, "lon": -66.1557, "timezone": "America/Puerto_Rico"},
+{"name": "Carolina", "state": null, "lat": 18.3808, "lon": -65.9574, "timezone": "America/Puerto_Rico"},
+{"name": "Ponce", "state": null, "lat": 18.0103, "lon": -66.624, "timezone": "America/Puerto_Rico"},
+{"name": "Arecibo", "state": null, "lat": 18.4724, "lon": -66.7157, "timezone": "America/Puerto_Rico"},
+{"name": "Caguas", "state": null, "lat": 18.2341, "lon": -66.0485, "timezone": "America/Puerto_Rico"},
+{"name": "Guaynabo", "state": null, "lat": 18.3575, "lon": -66.111, "timezone": "America/Puerto_Rico"},
+{"name": "Trujillo Alto", "state": null, "lat": 18.3547, "lon": -66.0074, "timezone": "America/Puerto_Rico"},
+{"name": "Mayagüez", "state": null, "lat": 18.2011, "lon": -67.1396, "timezone": "America/Puerto_Rico"},
+{"name": "Fajardo", "state": null, "lat": 18.3258, "lon": -65.6524, "timezone": "America/Puerto_Rico"},
+{"name": "Levittown", "state": null, "lat": 18.45, "lon": -66.1816, "timezone": "America/Puerto_Rico"},
+{"name": "Vega Baja", "state": null, "lat": 18.4444, "lon": -66.3877, "timezone": "America/Puerto_Rico"},
+{"name": "Cataño", "state": null, "lat": 18.4413, "lon": -66.1182, "timezone": "America/Puerto_Rico"},
+{"name": "Barceloneta", "state": null, "lat": 18.4505, "lon": -66.5385, "timezone": "America/Puerto_Rico"},
+{"name": "Guayama", "state": null, "lat": 17.9841, "lon": -66.1138, "timezone": "America/Puerto_Rico"},
+{"name": "Humacao", "state": null, "lat": 18.1497, "lon": -65.8274, "timezone": "America/Puerto_Rico"},
+{"name": "Yauco", "state": null, "lat": 18.035, "lon": -66.8499, "timezone": "America/Puerto_Rico"},
+{"name": "Cayey", "state": null, "lat": 18.1119, "lon": -66.166, "timezone": "America/Puerto_Rico"},
+{"name": "Candelaria", "state": null, "lat": 18.4041, "lon": -66.2088, "timezone": "America/Puerto_Rico"},
+{"name": "Manatí", "state": null, "lat": 18.4275, "lon": -66.4921, "timezone": "America/Puerto_Rico"},
+{"name": "Aguadilla", "state": null, "lat": 18.4275, "lon": -67.1541, "timezone": "America/Puerto_Rico"}
+]
+}

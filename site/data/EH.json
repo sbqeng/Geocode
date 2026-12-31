@@ -1,0 +1,10 @@
+{
+"country": "EH",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Laayoune", "state": null, "lat": 27.1418, "lon": -13.188, "timezone": "Africa/El_Aaiun"},
+{"name": "Dakhla", "state": null, "lat": 23.6848, "lon": -15.958, "timezone": "Africa/El_Aaiun"},
+{"name": "Boujdour", "state": null, "lat": 26.1307, "lon": -14.4851, "timezone": "Africa/El_Aaiun"},
+{"name": "El Marsa", "state": null, "lat": 27.0961, "lon": -13.4158, "timezone": "Africa/El_Aaiun"}
+]
+}

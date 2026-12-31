@@ -1,0 +1,8 @@
+{
+"country": "MC",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Monaco", "state": null, "lat": 43.7372, "lon": 7.4215, "timezone": "Europe/Monaco"},
+{"name": "Monte-Carlo", "state": null, "lat": 43.7398, "lon": 7.4273, "timezone": "Europe/Monaco"}
+]
+}

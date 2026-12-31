@@ -1,0 +1,9 @@
+{
+"country": "KM",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Moroni", "state": null, "lat": -11.7022, "lon": 43.2551, "timezone": "Indian/Comoro"},
+{"name": "Moutsamoudou", "state": null, "lat": -12.1667, "lon": 44.3994, "timezone": "Indian/Comoro"},
+{"name": "Fomboni", "state": null, "lat": -12.2876, "lon": 43.7434, "timezone": "Indian/Comoro"}
+]
+}

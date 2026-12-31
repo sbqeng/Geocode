@@ -1,0 +1,25 @@
+{
+"country": "NA",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Windhoek", "state": null, "lat": -22.5594, "lon": 17.0832, "timezone": "Africa/Windhoek"},
+{"name": "Rundu", "state": null, "lat": -17.918, "lon": 19.7731, "timezone": "Africa/Windhoek"},
+{"name": "Walvis Bay", "state": null, "lat": -22.9575, "lon": 14.5053, "timezone": "Africa/Windhoek"},
+{"name": "Swakopmund", "state": null, "lat": -22.6784, "lon": 14.5266, "timezone": "Africa/Windhoek"},
+{"name": "Oshakati", "state": null, "lat": -17.7883, "lon": 15.7044, "timezone": "Africa/Windhoek"},
+{"name": "Rehoboth", "state": null, "lat": -23.317, "lon": 17.09, "timezone": "Africa/Windhoek"},
+{"name": "Katima Mulilo", "state": null, "lat": -17.5047, "lon": 24.2757, "timezone": "Africa/Windhoek"},
+{"name": "Otjiwarongo", "state": null, "lat": -20.4637, "lon": 16.6477, "timezone": "Africa/Windhoek"},
+{"name": "Ondangwa", "state": null, "lat": -17.9082, "lon": 15.9804, "timezone": "Africa/Windhoek"},
+{"name": "Okahandja", "state": null, "lat": -21.9814, "lon": 16.9029, "timezone": "Africa/Windhoek"},
+{"name": "Grootfontein", "state": null, "lat": -19.5733, "lon": 18.1003, "timezone": "Africa/Windhoek"},
+{"name": "Ongwediva", "state": null, "lat": -17.772, "lon": 15.7656, "timezone": "Africa/Windhoek"},
+{"name": "Keetmanshoop", "state": null, "lat": -26.5765, "lon": 18.1336, "timezone": "Africa/Windhoek"},
+{"name": "Helao Nafidi", "state": null, "lat": -17.3932, "lon": 15.8911, "timezone": "Africa/Windhoek"},
+{"name": "Tsumeb", "state": null, "lat": -19.2484, "lon": 17.7135, "timezone": "Africa/Windhoek"},
+{"name": "Gobabis", "state": null, "lat": -22.4534, "lon": 18.9716, "timezone": "Africa/Windhoek"},
+{"name": "Katutura", "state": null, "lat": -22.5231, "lon": 17.0603, "timezone": "Africa/Windhoek"},
+{"name": "Ndiyona", "state": null, "lat": -18.0389, "lon": 20.7006, "timezone": "Africa/Windhoek"},
+{"name": "Lüderitz", "state": null, "lat": -26.6481, "lon": 15.1538, "timezone": "Africa/Windhoek"}
+]
+}
