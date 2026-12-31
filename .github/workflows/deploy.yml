@@ -5,7 +5,7 @@ name: Deploy
 on:
   push:
     branches: [master]
-    paths: ["site/**", ".github/workflows/deploy.yml"]
+    paths: ["site/**", "src/**", "tsconfig*.json", "package*.json", ".github/workflows/deploy.yml"]
   workflow_dispatch:
 
 permissions:
@@ -43,6 +43,9 @@ jobs:
             exit 1
           fi
           echo "LIVE_BRANCH=$branch" >> "$GITHUB_ENV"
+
+      - name: Build the site
+        run: npm ci && npm run build
 
       - name: Upload the site
         run: npx --yes wrangler@4 pages deploy site --project-name="$PROJECT" --branch="$LIVE_BRANCH"

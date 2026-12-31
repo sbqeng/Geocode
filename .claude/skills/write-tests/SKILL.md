@@ -7,37 +7,21 @@ description: Add, change, run or debug tests for Mapoleo (the website in site/).
 
 The rules are in `CLAUDE.md`, "Rules for tests". Read them first. This page says which test to choose, where it goes and how to prove that it works.
 
-## What exists today
-
-- The website has no saved tests yet. The `site-check` skill has a script that tries the main searches in a real browser. It is a quick check, not a replacement for tests.
-
 ## Which kind of test
 
 Take the first one that can catch the problem. It is the fastest.
 
 | Question | Kind | Where |
 | --- | --- | --- |
-| Is it a calculation in `geo.js`, with no page needed? | Unit, with Node's own test runner | `tests/unit/*.test.mjs` |
+| Is it a calculation with no page needed? | Unit, with Node's own test runner | `tests/unit/*.test.ts` |
 | Does a visitor have to see, click or type something? | Browser, with Playwright | `tests/ui/*.spec.ts` |
 
-Unit tests need no packages:
-
-```js
-// tests/unit/geo.test.mjs
-import test from 'node:test';
-import assert from 'node:assert/strict';
-import { dms } from '../../site/geo.js';
-
-test('a point south of the equator is marked with S', () => {
-  assert.equal(dms(-0.5, 'N', 'S'), '0° 30′ 0″ S');
-});
-```
+In browser tests, selectors live in `tests/ui/mapoleo-page.ts` and expected texts in `tests/ui/expected.yaml`.
 
 ```bash
-node --test tests/unit/*.test.mjs
+npm run test:unit
+npm run build && npm run test:ui
 ```
-
-The first browser test also needs Playwright, a page object and a job on GitHub. That is a change of its own: agree on it with the owner first. Build it like the tests of [the owner's website](https://github.com/sbqeng/sbqeng.github.io/blob/master/CLAUDE.md): `test.step` blocks that call actions, selectors in page objects, values in YAML.
 
 ## Add a test
 

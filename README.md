@@ -64,7 +64,7 @@ mindmap
 
 ## 🏗️ Architecture
 
-There is no server. The website is a set of plain files, and all searching happens in your browser.
+There is no server. The website is written in TypeScript and published as plain files, and all searching happens in your browser.
 
 ```mermaid
 flowchart LR
@@ -85,9 +85,9 @@ What happens when you search:
 ```mermaid
 sequenceDiagram
   participant You
-  participant Page as app.js
-  participant Search as offline.js
-  participant Globe as globe.js
+  participant Page as app.ts
+  participant Search as offline.ts
+  participant Globe as globe.ts
   You->>Page: Dubai to Tokyo
   Page->>Search: find both cities
   Search-->>Page: coordinates and time zones
@@ -112,10 +112,12 @@ The page shows the same request in curl, Python, JavaScript, Java, C#, C, C++, G
 
 | Folder | What it holds |
 |---|---|
-| `site/` | The website: page, styles, scripts, fonts, city data |
+| `src/` | The website's code, in TypeScript |
+| `site/` | The page, styles, fonts and city data. The scripts are built into it from `src/` |
+| `tests/` | Tests of the calculations and of the website in a browser |
 | `site/data/` | One JSON file for each country |
 | `docs/` | Pictures for this README |
-| `.github/workflows/` | Automatic deployment and review |
+| `.github/workflows/` | Tests, deployment, the monthly ZIP code update and review |
 | `CLAUDE.md`, `.claude/skills/` | The rules of this project, and step-by-step guides for Claude Code |
 | `tools/` | The script that builds the ZIP code list |
 
@@ -123,13 +125,18 @@ The page shows the same request in curl, Python, JavaScript, Java, C#, C, C++, G
 
 **On your computer**
 
+You need [Node.js](https://nodejs.org/) 24 and Python 3.
+
 ```sh
-python -m http.server 8000 --directory site
+npm ci
+npm run serve
 ```
 
 Then open <http://localhost:8000>.
 
-**Online:** merge a pull request into `master`. If it changes `site/`, GitHub uploads it to Cloudflare and checks that <https://mapoleo.pages.dev> matches.
+**Tests:** run `npx playwright install chromium` once, then `npm test`. GitHub runs the same tests on every pull request.
+
+**Online:** merge a pull request into `master`. If it changes `site/` or `src/`, GitHub builds it, uploads it to Cloudflare and checks that <https://mapoleo.pages.dev> matches.
 
 ```mermaid
 flowchart LR

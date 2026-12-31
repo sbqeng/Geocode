@@ -5,21 +5,25 @@ Guide for anyone (human or AI) changing this repository. Keep it short and true;
 ## What this is
 
 Mapoleo: type a city, a route, coordinates or a list, and see it on a spinning globe. Live at <https://mapoleo.pages.dev>.
-The website is a set of plain files with no server and no build step. All searching happens in the visitor's browser.
+The website is written in TypeScript and published as plain files, with no server. All searching happens in the visitor's browser.
 
 ## Where things are
 
 | Path | What it holds |
 | --- | --- |
 | `site/index.html`, `site/style.css` | The page and its look. Every colour of the page is in the first two blocks of `style.css` (day and night) |
-| `site/app.js` | Reads the question, shows the answer, handles the buttons |
-| `site/geo.js` | Pure helpers with no page needed: distances, sun times, number formats, code samples |
-| `site/globe.js` | Draws the globe. It has its own colours for day and night |
-| `site/offline.js`, `site/sw.js` | The city search, and the copy that is kept on the device when "Works with no signal" is on |
+| `src/app.ts` | Reads the question, shows the answer, handles the buttons |
+| `src/geo.ts` | Pure helpers with no page needed: distances, sun times, number formats, code samples |
+| `src/globe.ts` | Draws the globe. It has its own colours for day and night |
+| `src/offline.ts`, `src/sw.ts` | The city search, and the copy that is kept on the device when "Works with no signal" is on |
+| `src/types.d.ts` | The shapes of places and answers |
+| `site/*.js` | Built from `src/` by `npm run build`. Not in git: never edit them |
+| `tests/unit/`, `tests/ui/` | Tests of the calculations, and of the website in a browser |
 | `site/cities.json`, `site/data/` | City data made from GeoNames. The script that made it is not in this repository, so never edit these files by hand |
-| `site/zips.json`, `tools/build_zips.py` | US ZIP codes from GeoNames, and the script that makes the file. Never edit the file by hand |
+| `site/zips.json`, `tools/build_zips.ts` | US ZIP codes from GeoNames, and the script that makes the file. Never edit the file by hand |
 | `docs/` | Pictures for the README |
-| `.github/workflows/deploy.yml` | Publishes `site/` to Cloudflare after a merge into `master`, then compares the live files |
+| `.github/workflows/test.yml` | Builds, checks the types and runs the tests on every pull request |
+| `.github/workflows/deploy.yml` | Builds and publishes `site/` to Cloudflare after a merge into `master`, then compares the live files |
 | `.github/workflows/zip-codes.yml` | Once a month, opens a pull request when GeoNames changed the US ZIP codes |
 | `.github/workflows/claude-review.yml` | Claude reviews every pull request from a branch of this repository that is not a draft |
 | `.claude/skills/` | Step-by-step guides that Claude Code loads when they fit (see the end of this file) |
@@ -27,15 +31,17 @@ The website is a set of plain files with no server and no build step. All search
 ## Commands
 
 ```bash
-python3 -m http.server 8000 --directory site   # the website on this computer, http://localhost:8000
+npm ci             # once
+npm run serve      # builds the website and opens it on http://localhost:8000
+npm test           # builds, checks the types, then runs the unit and browser tests (once: npx playwright install chromium)
 ```
 
 ## Things that break easily
 
-- **Merging publishes.** A merge into `master` that changes `site/` is live a minute later. There is no step in between.
-- **Offline copy.** A new file that the page needs must also be added to `FILES` in `offline.js`, or the page breaks without internet. The name in `CACHE` must be the same in `offline.js` and `sw.js`.
+- **Merging publishes.** A merge into `master` that changes `site/` or `src/` is live a minute later. There is no step in between.
+- **Offline copy.** A new file that the page needs must also be added to `FILES` in `offline.ts`, or the page breaks without internet. The name in `CACHE` must be the same in `offline.ts` and `sw.ts`.
 - **No server.** `<meta name="api-base" content="none">` in `index.html` tells the page that there is none. Leave it.
-- **Two themes, two places.** A colour change means `style.css` and, for the globe, `LOOKS` in `globe.js`.
+- **Two themes, two places.** A colour change means `style.css` and, for the globe, `LOOKS` in `globe.ts`.
 - **Text from outside is never HTML.** Names, CSV files and searches go into the page with `textContent`, never with `innerHTML`. Cells of a copied CSV go through `cell()`, so that a spreadsheet does not run them as a formula.
 - **Credit GeoNames** wherever the city data is shown or offered (its licence, CC BY 4.0, asks for it).
 
@@ -48,10 +54,11 @@ python3 -m http.server 8000 --directory site   # the website on this computer, h
 
 ## Code style
 
-- **KISS**: plain JavaScript modules, no framework, no build step. Prefer the simplest thing that works.
+- **KISS**: strict TypeScript built by `tsc` alone: no framework, no bundler. Prefer the simplest thing that works.
+- **Types**: no `any`. Import types with `import type`.
 - **DRY**: one place for each rule. Look for an existing helper before you write one.
 - **YAGNI**: no options, files or abstractions "for later". Delete what a change makes unused.
-- **Single responsibility**: a function does one thing, and its name says what. Pure calculations go in `geo.js`, page work in `app.js`.
+- **Single responsibility**: a function does one thing, and its name says what. Pure calculations go in `geo.ts`, page work in `app.ts`.
 - **Names**: plain English words, no abbreviations in new code.
 - **Comments**: short, and they say *why*. Every function that is not obvious gets a one-line description.
 - **Errors**: catch only what can fail and where something can be done about it. Never hide a failure.
