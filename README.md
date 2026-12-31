@@ -114,6 +114,7 @@ The page shows the same request in curl, Python, JavaScript, Java, C#, C, C++, G
 | `site/` | The website: page, styles, scripts, fonts, city data |
 | `site/data/` | One JSON file for each country |
 | `docs/` | Pictures for this README |
+| `.github/workflows/` | Automatic deployment |
 | `open_meteo_api/`, `system/`, `tests/` | The command-line tool and its tests |
 
 ## 🚀 Run and publish
@@ -126,7 +127,26 @@ python -m http.server 8000 --directory site
 
 Then open <http://localhost:8000>.
 
-**Online:** in Cloudflare, upload the contents of `site/` to the `mapoleo` Pages project.
+**Online:** merge a pull request into `master`. If it changes `site/`, GitHub uploads it to Cloudflare and checks that <https://mapoleo.pages.dev> matches.
+
+```mermaid
+flowchart LR
+  PR[Pull request] -->|merge| M[master] --> A[GitHub Actions] --> C[Cloudflare Pages] --> L[mapoleo.pages.dev]
+```
+
+<details>
+<summary>One-time setup</summary>
+
+Add two secrets under **Settings > Secrets and variables > Actions**:
+
+| Secret | Where it comes from |
+|---|---|
+| `CLOUDFLARE_API_TOKEN` | Cloudflare: **My Profile > API Tokens**, a custom token with **Account > Cloudflare Pages > Edit** |
+| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare: **Workers & Pages**, shown as **Account ID** |
+
+To deploy again without a merge, open **Actions > Deploy > Run workflow**.
+
+</details>
 
 ## ⌨️ Command-line tool
 
