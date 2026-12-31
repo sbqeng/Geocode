@@ -21,7 +21,7 @@ The repository also holds a small Python command-line tool, which is separate fr
 | `docs/` | Pictures for the README |
 | `geolocation_utility.py`, `open_meteo_api/`, `system/`, `tests/` | The command-line tool and its tests |
 | `.github/workflows/deploy.yml` | Publishes `site/` to Cloudflare after a merge into `master`, then compares the live files |
-| `.github/workflows/claude-review.yml` | Claude reviews every pull request |
+| `.github/workflows/claude-review.yml` | Claude reviews every pull request from a branch of this repository that is not a draft |
 | `.claude/skills/` | Step-by-step guides that Claude Code loads when they fit (see the end of this file) |
 
 ## Commands

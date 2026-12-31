@@ -27,8 +27,10 @@ function report(name, actual, expected) {
 /** Types a search and returns the headline of the answer. */
 async function search(page, text) {
   await page.fill('#q', text);
+  // Emptied first, so that the wait below can't be satisfied by the previous answer.
+  await page.evaluate(() => { document.querySelector('#answer').textContent = ''; });
   await page.press('#q', 'Enter');
-  await page.waitForFunction(() => !['Loading', 'Looking…'].includes(document.querySelector('#answer').textContent));
+  await page.waitForFunction(() => !['', 'Loading', 'Looking…'].includes(document.querySelector('#answer').textContent));
   return page.textContent('#answer');
 }
 
@@ -48,6 +50,7 @@ async function checkScreen(browser, name, screen) {
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   await page.goto(address);
+  await page.waitForFunction(() => document.querySelector('#answer').textContent !== 'Loading');
   for (const [text, answer] of SEARCHES) report(`${name}: ${text}`, await search(page, text), answer);
   await page.click('#night-theme');
   report(`${name}: night theme`, await page.getAttribute('html', 'data-theme'), 'night');

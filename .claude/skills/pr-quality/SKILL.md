@@ -13,7 +13,7 @@ description: Check and score a change to Mapoleo before a pull request, against 
 
 - The tests that fit the change (`write-tests` skill).
 - If `site/` changed: the `site-check` skill.
-- Nothing private was added: `git diff --merge-base origin/master | grep -nEi '^\+.*(api[_-]?key|token|secret|password|@gmail)'`. Names of secrets, such as `CLOUDFLARE_API_TOKEN`, are fine. Values are not.
+- Nothing private was added: `git diff --merge-base origin/master -- . ':!CLAUDE.md' ':!.claude' ':!site/cities.json' ':!site/data' | grep -nE '^\+.*([Aa][Pp][Ii][_-]?[Kk][Ee][Yy]|[Tt]oken|TOKEN|[Ss]ecret|SECRET|[Pp]assword|@gmail|sk-[A-Za-z0-9_-]{20}|gh[pousr]_[A-Za-z0-9]{20}|[0-9a-f]{32})'`. Read the files that the command leaves out yourself. Names of secrets, such as `CLOUDFLARE_API_TOKEN`, are fine. Values are not.
 
 ## 3. Score it
 
