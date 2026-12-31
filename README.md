@@ -151,7 +151,7 @@ To deploy again without a merge, open **Actions > Deploy > Run workflow**.
 
 ## ⌨️ Command-line tool
 
-A small Python 3.9+ tool that looks up places in the United States with the [Open-Meteo](https://open-meteo.com/) Geocoding API. It needs no key and is free for non-commercial use.
+A small Python 3.9+ tool that looks up cities by name, and US places by ZIP code, with the [Open-Meteo](https://open-meteo.com/) Geocoding API. It needs no key and is free for non-commercial use.
 
 ```sh
 pip install -r requirements.txt
