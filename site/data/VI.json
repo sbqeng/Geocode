@@ -1,8 +1,0 @@
-{
-"country": "VI",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Saint Croix", "state": null, "lat": 17.7275, "lon": -64.747, "timezone": "America/St_Thomas"},
-{"name": "Charlotte Amalie", "state": null, "lat": 18.3419, "lon": -64.9307, "timezone": "America/St_Thomas"}
-]
-}

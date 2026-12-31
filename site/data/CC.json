@@ -1,7 +1,0 @@
-{
-"country": "CC",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "West Island", "state": null, "lat": -12.1568, "lon": 96.8225, "timezone": "Indian/Cocos"}
-]
-}

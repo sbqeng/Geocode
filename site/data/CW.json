@@ -1,8 +1,0 @@
-{
-"country": "CW",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Willemstad", "state": null, "lat": 12.1225, "lon": -68.8864, "timezone": "America/Curacao"},
-{"name": "Bandariba", "state": null, "lat": 12.0926, "lon": -68.8309, "timezone": "America/Curacao"}
-]
-}

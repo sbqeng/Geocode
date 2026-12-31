@@ -1,7 +1,0 @@
-{
-"country": "VU",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Port-Vila", "state": null, "lat": -17.7365, "lon": 168.3137, "timezone": "Pacific/Efate"}
-]
-}

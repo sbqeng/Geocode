@@ -1,7 +1,0 @@
-{
-"country": "AG",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Saint John’s", "state": null, "lat": 17.121, "lon": -61.8433, "timezone": "America/Antigua"}
-]
-}

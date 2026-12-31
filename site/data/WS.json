@@ -1,7 +1,0 @@
-{
-"country": "WS",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Apia", "state": null, "lat": -13.8333, "lon": -171.7667, "timezone": "Pacific/Apia"}
-]
-}

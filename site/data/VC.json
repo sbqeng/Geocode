@@ -1,8 +1,0 @@
-{
-"country": "VC",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Kingstown", "state": null, "lat": 13.1553, "lon": -61.2274, "timezone": "America/St_Vincent"},
-{"name": "Calliaqua", "state": null, "lat": 13.1287, "lon": -61.1918, "timezone": "America/St_Vincent"}
-]
-}

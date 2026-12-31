@@ -1,7 +1,0 @@
-{
-"country": "NF",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Kingston", "state": null, "lat": -29.0546, "lon": 167.9663, "timezone": "Pacific/Norfolk"}
-]
-}

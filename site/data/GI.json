@@ -1,7 +1,0 @@
-{
-"country": "GI",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Gibraltar", "state": null, "lat": 36.1447, "lon": -5.3526, "timezone": "Europe/Gibraltar"}
-]
-}

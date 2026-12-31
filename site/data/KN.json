@@ -1,7 +1,0 @@
-{
-"country": "KN",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Basseterre", "state": null, "lat": 17.2955, "lon": -62.725, "timezone": "America/St_Kitts"}
-]
-}

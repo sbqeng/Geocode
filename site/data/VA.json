@@ -1,7 +1,0 @@
-{
-"country": "VA",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Vatican City", "state": null, "lat": 41.9027, "lon": 12.4541, "timezone": "Europe/Vatican"}
-]
-}

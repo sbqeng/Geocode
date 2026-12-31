@@ -1,8 +1,0 @@
-{
-"country": "MS",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Brades", "state": null, "lat": 16.7918, "lon": -62.2106, "timezone": "America/Montserrat"},
-{"name": "Plymouth", "state": null, "lat": 16.7055, "lon": -62.2129, "timezone": "America/Montserrat"}
-]
-}

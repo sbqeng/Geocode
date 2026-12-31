@@ -1,7 +1,0 @@
-{
-"country": "AX",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Mariehamn", "state": null, "lat": 60.0973, "lon": 19.9348, "timezone": "Europe/Mariehamn"}
-]
-}

@@ -1,7 +1,0 @@
-{
-"country": "SH",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Jamestown", "state": null, "lat": -15.9249, "lon": -5.7182, "timezone": "Atlantic/St_Helena"}
-]
-}

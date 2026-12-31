@@ -1,7 +1,0 @@
-{
-"country": "DM",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Roseau", "state": null, "lat": 15.3017, "lon": -61.3881, "timezone": "America/Dominica"}
-]
-}

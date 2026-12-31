@@ -1,7 +1,0 @@
-{
-"country": "FO",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Tórshavn", "state": null, "lat": 62.0097, "lon": -6.7716, "timezone": "Atlantic/Faroe"}
-]
-}

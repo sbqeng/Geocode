@@ -1,7 +1,0 @@
-{
-"country": "GG",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Saint Peter Port", "state": null, "lat": 49.4598, "lon": -2.5353, "timezone": "Europe/Guernsey"}
-]
-}

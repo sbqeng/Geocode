@@ -1,8 +1,0 @@
-{
-"country": "KY",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "George Town", "state": null, "lat": 19.2866, "lon": -81.3744, "timezone": "America/Cayman"},
-{"name": "West Bay", "state": null, "lat": 19.382, "lon": -81.3928, "timezone": "America/Cayman"}
-]
-}

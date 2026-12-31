@@ -1,7 +1,0 @@
-{
-"country": "TF",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Port-aux-Français", "state": null, "lat": -49.3492, "lon": 70.2194, "timezone": "Indian/Kerguelen"}
-]
-}

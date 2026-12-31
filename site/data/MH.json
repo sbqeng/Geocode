@@ -1,8 +1,0 @@
-{
-"country": "MH",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Majuro", "state": null, "lat": 7.0897, "lon": 171.3803, "timezone": "Pacific/Majuro"},
-{"name": "Dalap-Uliga-Dorrit", "state": null, "lat": 7.087, "lon": 171.377, "timezone": "Pacific/Majuro"}
-]
-}

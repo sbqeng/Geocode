@@ -1,7 +1,0 @@
-{
-"country": "PM",
-"source": "GeoNames (geonames.org), CC BY 4.0",
-"cities": [
-{"name": "Saint-Pierre", "state": null, "lat": 46.7791, "lon": -56.1773, "timezone": "America/Miquelon"}
-]
-}
