@@ -114,7 +114,8 @@ The page shows the same request in curl, Python, JavaScript, Java, C#, C, C++, G
 | `site/` | The website: page, styles, scripts, fonts, city data |
 | `site/data/` | One JSON file for each country |
 | `docs/` | Pictures for this README |
-| `.github/workflows/` | Automatic deployment |
+| `.github/workflows/` | Automatic deployment and review |
+| `CLAUDE.md`, `.claude/skills/` | The rules of this project, and step-by-step guides for Claude Code |
 | `open_meteo_api/`, `system/`, `tests/` | The command-line tool and its tests |
 
 ## 🚀 Run and publish
