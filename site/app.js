@@ -287,7 +287,7 @@ async function renderOffline(busy, note) {
   $('offline').disabled = busy || !offline.supported();
   $('offline-text').textContent = note || (!offline.supported() ? 'This needs a secure address (https) and an up-to-date browser.'
     : on ? 'Saved. You can now search 34,000 cities and towns on this device, with no internet.'
-      : 'Switch on to save 34,000 cities and towns to this device (about 3 MB). Then search them with no internet.');
+      : 'Switch on to save 34,000 cities and towns to this device (about 4 MB). Then search them with no internet.');
 }
 $('offline').onclick = async () => {
   const on = await offline.isOn();
