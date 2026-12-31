@@ -41,5 +41,5 @@ jobs:
           git push --force origin "$BRANCH"
           if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
             gh pr create --head "$BRANCH" --title "Update the US ZIP codes" \
-              --body "GeoNames changed its US ZIP code list. Merging publishes it on the website."
+              --body "GeoNames changed its US ZIP code list. Merging publishes it on the website. The Claude review does not start by itself on this pull request, so check the file before you merge."
           fi
