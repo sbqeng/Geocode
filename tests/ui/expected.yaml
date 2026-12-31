@@ -1,0 +1,41 @@
+# What a visitor types, and the headline they must see.
+found:
+  - { what: a city, type: Madison, see: 'Madison, Wisconsin, United States' }
+  - { what: a city with its state, type: 'Springfield, IL', see: 'Springfield, Illinois, United States' }
+  - { what: a city typed without accents, type: Sao Paulo, see: 'São Paulo, Brazil' }
+  - { what: a route, type: London to Sydney, see: London to Sydney }
+  - { what: coordinates, type: '64.15, -21.94', see: 'Reykjavík, Iceland' }
+  - { what: a list, type: 'Berlin; Cairo; Lagos', see: 3 of 3 places found }
+  - { what: a list with an unknown place, type: 'Berlin; Nowhereville', see: 1 of 2 places found }
+  - { what: a US ZIP code, type: '10001', see: 'New York, New York, United States' }
+  - { what: a ZIP+4 code, type: '10001-1234', see: 'New York, New York, United States' }
+  - { what: a point in the ocean, type: '0, -30', see: No town at this point }
+refused:
+  - { what: an unknown city, type: Nowhereville, see: 'No place found for “Nowhereville”.' }
+  - { what: an unknown ZIP code, type: '00000', see: 'No place found for “00000”.' }
+  - { what: a foreign postal code, type: SW1A 1AA, see: 'Only US ZIP codes work, such as 10001. Or try a city.' }
+  - { what: an empty list, type: ';', see: The list is empty. }
+  - { what: a route to an unknown city, type: Dubai to Nowhereville, see: '“Nowhereville” isn’t in the list of 34,000 cities.' }
+  - { what: HTML in the search box, type: '<img src=x>', see: 'No place found for “<img src=x>”.' }
+formats: # of Tokyo, in the order the page shows them
+  - '35.6895, 139.6917'
+  - '35° 41′ 22″ N, 139° 41′ 30″ E'
+  - '{"type":"Point","coordinates":[139.6917,35.6895]}'
+  - 'https://www.openstreetmap.org/?mlat=35.6895&mlon=139.6917#map=12/35.6895/139.6917'
+languages:
+  - { name: curl, starts: curl " }
+  - { name: Python, starts: import requests }
+  - { name: JavaScript, starts: const url }
+  - { name: Java, starts: import java.net.URI }
+  - { name: 'C#', starts: using System; }
+  - { name: C, starts: '#include <curl/curl.h>' }
+  - { name: C++, starts: '#include <curl/curl.h>' }
+  - { name: Go, starts: package main }
+  - { name: PHP, starts: <?php }
+  - { name: Ruby, starts: require "json" }
+  - { name: Kotlin, starts: import java.net.URI }
+  - { name: Swift, starts: import Foundation }
+csv:
+  - { what: rows that start with an empty cell, content: "id,city\n,Paris\n2,Oslo\n", see: 'Paris; Oslo' }
+  - { what: a comma inside quotes, content: "city,note\n\"Springfield, IL\",home\n", see: 'Springfield, IL' }
+  - { what: no header row, content: "Berlin\nCairo\n", see: 'Berlin; Cairo' }
