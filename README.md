@@ -64,7 +64,7 @@ mindmap
 
 ## 🏗️ Architecture
 
-There is no server. The website is a set of plain files, and all searching happens in your browser.
+There is no server. The website is written in TypeScript and published as plain files, and all searching happens in your browser.
 
 ```mermaid
 flowchart LR
