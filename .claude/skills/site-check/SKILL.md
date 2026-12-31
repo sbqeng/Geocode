@@ -23,7 +23,7 @@ A script does not see ugly. Open the page and look at what you changed:
 
 - day and night
 - a wide window and a phone (390 pixels)
-- a long name, such as `Dolores Hidalgo Cuna de la Independencia Nacional`
+- a long name, such as `Karachi University Employees Co-operative Housing Society`
 - with the keyboard only: can you reach it, and can you see where you are?
 
 ## 3. After a merge
