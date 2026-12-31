@@ -117,7 +117,7 @@ The page shows the same request in curl, Python, JavaScript, Java, C#, C, C++, G
 | `tests/` | Tests of the calculations and of the website in a browser |
 | `site/data/` | One JSON file for each country |
 | `docs/` | Pictures for this README |
-| `.github/workflows/` | Automatic deployment and review |
+| `.github/workflows/` | Tests, deployment, the monthly ZIP code update and review |
 | `CLAUDE.md`, `.claude/skills/` | The rules of this project, and step-by-step guides for Claude Code |
 | `tools/` | The script that builds the ZIP code list |
 
