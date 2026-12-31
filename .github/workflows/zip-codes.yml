@@ -16,7 +16,7 @@ concurrency: zip-codes
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
       BRANCH: zip-codes-update
       GH_TOKEN: ${{ github.token }}
@@ -31,6 +31,14 @@ jobs:
           curl -sSfL --retry 3 -o "$RUNNER_TEMP/US.zip" https://download.geonames.org/export/zip/US.zip
           unzip -p "$RUNNER_TEMP/US.zip" US.txt | node tools/build_zips.ts
 
+      # GitHub starts no other workflow for a pull request that a workflow opens, so the new list is tested here.
+      - name: Test the website with the new list
+        run: |
+          if git diff --quiet -- site/zips.json; then exit 0; fi
+          npm ci
+          npx playwright install --with-deps chromium
+          npm test
+
       - name: Open a pull request if it changed
         run: |
           if git diff --quiet -- site/zips.json; then
@@ -44,5 +52,5 @@ jobs:
           git push --force origin "$BRANCH"
           if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
             gh pr create --head "$BRANCH" --title "Update the US ZIP codes" \
-              --body "GeoNames changed its US ZIP code list. Merging publishes it on the website."
+              --body "GeoNames changed its US ZIP code list. The tests passed with it before this was opened. Merging publishes it on the website."
           fi
