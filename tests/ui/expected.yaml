@@ -41,3 +41,15 @@ csv:
   - { what: no header row, content: "Berlin\nCairo\n", see: 'Berlin; Cairo' }
 messages:
   zipListMissing: The ZIP code list didn’t load. Check your internet and try again.
+firstExample: Dubai to Tokyo # answered when the page opens
+route: { distance: '16,994 km' } # London to Sydney
+countryCode: { heading: 'Cities in Egypt, for your code', file: /data/EG.json }
+offline: { city: 'Cairo, Egypt', zipPlace: 'New York, New York, United States' }
+list:
+  allFound: 4 of 4 places found
+  places: 'Berlin; Cairo; Lagos; Mumbai'
+  atLimit: 50 of 50 places
+  overLimit: 51 places. Remove 1 to run the list.
+  withFormula: 1 of 2 places found
+  formulaCell: "\n'=1+1,"
+  copied: Copied

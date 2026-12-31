@@ -18,3 +18,7 @@ test('the file lists the codes in order, also codes that start with a zero', () 
 
   assert.ok(toJson(zips).startsWith('{"01001":'));
 });
+
+test('a broken line stops the build', () => {
+  assert.throws(() => readZips('US\t62701\tSpringfield'), /Broken line/);
+});

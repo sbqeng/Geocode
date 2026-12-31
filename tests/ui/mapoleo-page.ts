@@ -1,4 +1,5 @@
 import { test as base, expect, type Locator, type Page } from '@playwright/test';
+import { expected } from './expected';
 
 /** Everything a visitor can see or use on the page, and what they can do with it. */
 export class MapoleoPage {
@@ -41,7 +42,7 @@ export class MapoleoPage {
   /** Opens the page and waits for the first example to be answered. */
   async open(): Promise<void> {
     await this.page.goto('./');
-    await expect(this.answer).toHaveText('Dubai to Tokyo');
+    await expect(this.answer).toHaveText(expected.firstExample);
   }
 
   async search(text: string): Promise<void> {

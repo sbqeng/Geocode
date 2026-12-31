@@ -1,10 +1,5 @@
-import { readFileSync } from 'node:fs';
-import { parse } from 'yaml';
+import { expected } from './expected';
 import { expect, test } from './mapoleo-page';
-
-const { messages } = parse(readFileSync(new URL('./expected.yaml', import.meta.url), 'utf8')) as {
-  messages: { zipListMissing: string };
-};
 
 test('the chosen theme is remembered', async ({ mapoleo }) => {
   await test.step('choose the night theme', () => mapoleo.theme('Night'));
@@ -29,17 +24,17 @@ test('cities and ZIP codes are found without internet @phone', async ({ mapoleo,
   await test.step('lose the internet and open the page again', async () => {
     await context.setOffline(true);
     await mapoleo.page.reload();
-    await expect(mapoleo.answer).toHaveText('Dubai to Tokyo');
+    await expect(mapoleo.answer).toHaveText(expected.firstExample);
   });
 
   await test.step('search for a city', async () => {
     await mapoleo.search('Cairo');
-    await expect(mapoleo.answer).toHaveText('Cairo, Egypt');
+    await expect(mapoleo.answer).toHaveText(expected.offline.city);
   });
 
   await test.step('search for a ZIP code', async () => {
     await mapoleo.search('10001');
-    await expect(mapoleo.answer).toHaveText('New York, New York, United States');
+    await expect(mapoleo.answer).toHaveText(expected.offline.zipPlace);
   });
 });
 
@@ -48,5 +43,5 @@ test('a ZIP code search with no internet and no saved list says what to do', asy
 
   await mapoleo.search('10001');
 
-  await expect(mapoleo.answer).toHaveText(messages.zipListMissing);
+  await expect(mapoleo.answer).toHaveText(expected.messages.zipListMissing);
 });

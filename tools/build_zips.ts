@@ -15,7 +15,9 @@ export function readZips(text: string): Record<string, Zip> {
   for (const line of text.split(/\r?\n/).filter(Boolean)) {
     const fields = line.split('\t');
     const [code, place, state, latitude, longitude] = [1, 2, 3, 9, 10].map((column) => fields[column]);
-    zips[code] = [place, state || null, Number(Number(latitude).toFixed(4)), Number(Number(longitude).toFixed(4))];
+    const position = [latitude, longitude].map((value) => (value?.trim() ? Number(Number(value).toFixed(4)) : NaN));
+    if (!code || !position.every(Number.isFinite)) throw new Error(`Broken line in the GeoNames file: ${line}`);
+    zips[code] = [place, state || null, position[0], position[1]];
   }
   return zips;
 }

@@ -1,10 +1,5 @@
-import { readFileSync } from 'node:fs';
-import { parse } from 'yaml';
+import { expected } from './expected';
 import { expect, test } from './mapoleo-page';
-
-type Search = { what: string; type: string; see: string };
-const expected: { found: Search[]; refused: Search[]; formats: string[]; languages: { name: string; starts: string }[] } =
-  parse(readFileSync(new URL('expected.yaml', import.meta.url), 'utf8'));
 
 for (const { what, type, see } of [...expected.found, ...expected.refused]) {
   test(`searching for ${what} shows the right headline`, async ({ mapoleo }) => {
@@ -23,14 +18,14 @@ test('a place is shown in four coordinate formats', async ({ mapoleo }) => {
 test('the distance of a route is shown', async ({ mapoleo }) => {
   await mapoleo.search('London to Sydney');
 
-  await expect(mapoleo.distance).toHaveText('16,994 km');
+  await expect(mapoleo.distance).toHaveText(expected.route.distance);
 });
 
 test('the code section offers the file of the country', async ({ mapoleo }) => {
   await mapoleo.search('Cairo');
 
-  await expect(mapoleo.codeHeading).toHaveText('Cities in Egypt, for your code');
-  await expect(mapoleo.code).toContainText('/data/EG.json');
+  await expect(mapoleo.codeHeading).toHaveText(expected.countryCode.heading);
+  await expect(mapoleo.code).toContainText(expected.countryCode.file);
 });
 
 for (const { name, starts } of expected.languages) {
