@@ -1,0 +1,7 @@
+{
+"country": "MV",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Male", "state": null, "lat": 4.1752, "lon": 73.5092, "timezone": "Indian/Maldives"}
+]
+}

@@ -1,0 +1,7 @@
+{
+"country": "PN",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Adamstown", "state": null, "lat": -25.066, "lon": -130.1015, "timezone": "Pacific/Pitcairn"}
+]
+}

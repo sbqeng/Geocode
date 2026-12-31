@@ -1,0 +1,20 @@
+{
+"country": "RE",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Saint-Denis", "state": null, "lat": -20.8823, "lon": 55.4504, "timezone": "Indian/Reunion"},
+{"name": "Saint-Paul", "state": null, "lat": -21.0096, "lon": 55.2713, "timezone": "Indian/Reunion"},
+{"name": "Saint-Pierre", "state": null, "lat": -21.3393, "lon": 55.4781, "timezone": "Indian/Reunion"},
+{"name": "Le Tampon", "state": null, "lat": -21.2766, "lon": 55.5177, "timezone": "Indian/Reunion"},
+{"name": "Saint-André", "state": null, "lat": -20.9633, "lon": 55.6503, "timezone": "Indian/Reunion"},
+{"name": "Saint-Louis", "state": null, "lat": -21.2858, "lon": 55.4112, "timezone": "Indian/Reunion"},
+{"name": "Saint-Joseph", "state": null, "lat": -21.3777, "lon": 55.6169, "timezone": "Indian/Reunion"},
+{"name": "Saint-Benoît", "state": null, "lat": -21.0379, "lon": 55.7155, "timezone": "Indian/Reunion"},
+{"name": "La Possession", "state": null, "lat": -20.9291, "lon": 55.3348, "timezone": "Indian/Reunion"},
+{"name": "Saint-Leu", "state": null, "lat": -21.1706, "lon": 55.2882, "timezone": "Indian/Reunion"},
+{"name": "Sainte-Marie", "state": null, "lat": -20.8969, "lon": 55.5506, "timezone": "Indian/Reunion"},
+{"name": "Le Port", "state": null, "lat": -20.9375, "lon": 55.2942, "timezone": "Indian/Reunion"},
+{"name": "Piton Saint-Leu", "state": null, "lat": -21.2196, "lon": 55.3151, "timezone": "Indian/Reunion"},
+{"name": "Sainte-Suzanne", "state": null, "lat": -20.9062, "lon": 55.6079, "timezone": "Indian/Reunion"}
+]
+}

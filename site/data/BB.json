@@ -1,0 +1,7 @@
+{
+"country": "BB",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Bridgetown", "state": null, "lat": 13.1073, "lon": -59.6202, "timezone": "America/Barbados"}
+]
+}

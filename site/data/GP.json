@@ -1,0 +1,16 @@
+{
+"country": "GP",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Les Abymes", "state": null, "lat": 16.273, "lon": -61.5051, "timezone": "America/Guadeloupe"},
+{"name": "Baie-Mahault", "state": null, "lat": 16.2674, "lon": -61.5854, "timezone": "America/Guadeloupe"},
+{"name": "Le Gosier", "state": null, "lat": 16.2062, "lon": -61.4931, "timezone": "America/Guadeloupe"},
+{"name": "Petit-Bourg", "state": null, "lat": 16.1916, "lon": -61.5914, "timezone": "America/Guadeloupe"},
+{"name": "Sainte-Anne", "state": null, "lat": 16.2256, "lon": -61.381, "timezone": "America/Guadeloupe"},
+{"name": "Le Moule", "state": null, "lat": 16.3316, "lon": -61.3466, "timezone": "America/Guadeloupe"},
+{"name": "Sainte-Rose", "state": null, "lat": 16.3326, "lon": -61.6969, "timezone": "America/Guadeloupe"},
+{"name": "Capesterre-Belle-Eau", "state": null, "lat": 16.045, "lon": -61.5643, "timezone": "America/Guadeloupe"},
+{"name": "Pointe-à-Pitre", "state": null, "lat": 16.2364, "lon": -61.5346, "timezone": "America/Guadeloupe"},
+{"name": "Basse-Terre", "state": null, "lat": 15.9971, "lon": -61.7321, "timezone": "America/Guadeloupe"}
+]
+}

@@ -1,53 +1,157 @@
-# Geolocation Utility
+<div align="center">
 
-This is a command-line utility to fetch geolocation data (latitude, longitude, and place details) from the Open-Meteo Geocoding API based on city/state or ZIP code input.
+# 🎩 Mapoleo
 
-## Prerequisites
-- Python 3.7+
-- `pip` package manager
+**Hold the world in one box.**
+Type a city, a route, coordinates or a list, and see it on a spinning glass globe.
 
-## Installation
+### [▶ Open Mapoleo](https://mapoleo.pages.dev)
 
-1. **Clone the repository:**
-   ```sh
-   git clone <repository-url>
-   cd <repository-folder>
-   ```
+![Mapoleo showing routes and lists on a globe, then switching to night](docs/demo.gif)
 
-2. **Create and activate a virtual environment (optional but recommended):**
-   ```sh
-   python -m venv venv
-   source venv/bin/activate  # On Windows use: venv\Scripts\activate
-   ```
+</div>
 
-3. **Install dependencies:**
-   ```sh
-   pip install -r requirements.txt
-   ```
+## ✨ Try these
 
-## Usage
-Run the command with the `--locations` flag followed by city/state or ZIP codes:
-```sh
-python geolocation_utility.py --locations Madison, WI 10001
+| Type this | You get |
+|---|---|
+| `Madison` | Coordinates, local time, sunrise and sunset |
+| `Dubai to Tokyo` | A route on the globe and the distance |
+| `64.15, -21.94` | The nearest city to that point |
+| `Berlin; Cairo; Lagos` | Up to 50 places at once, or open a CSV file |
+
+## 🧠 What it can do
+
+```mermaid
+mindmap
+  root((Mapoleo))
+    Find
+      Cities
+      Routes
+      Coordinates
+      Lists and CSV
+    See
+      Glass globe
+      Day and night
+      Local time
+      Distance
+    Copy
+      Decimal
+      Degrees
+      GeoJSON
+      Map link
+    Build
+      12 code languages
+      Country JSON files
+    Offline
+      One switch
+      Saved on your device
 ```
-Example output:
+
+## 📸 Screenshots
+
+| Day | Night |
+|---|---|
+| ![Day theme](docs/day.png) | ![Night theme](docs/night.png) |
+
+<table>
+<tr>
+<td width="30%" valign="top"><img src="docs/phone.png" alt="Mapoleo on a phone"><br><sub>On a phone</sub></td>
+<td valign="top"><img src="docs/code.png" alt="Code samples"><br><sub>Ready-made code for your app</sub></td>
+</tr>
+</table>
+
+## 🏗️ Architecture
+
+There is no server. The website is a set of plain files, and all searching happens in your browser.
+
+```mermaid
+flowchart LR
+  G[GeoNames city list] -->|built once| F[Static files in site/]
+  F --> H[Cloudflare Pages]
+  H --> B
+  subgraph B[Your browser]
+    UI[Page and search box] --> S[City search]
+    UI --> Globe[Globe]
+    S --> C[(cities.json)]
+    SW[Offline cache] -.-> C
+  end
+  D[Your own app] -->|reads data/XX.json| H
+```
+
+What happens when you search:
+
+```mermaid
+sequenceDiagram
+  participant You
+  participant Page as app.js
+  participant Search as offline.js
+  participant Globe as globe.js
+  You->>Page: Dubai to Tokyo
+  Page->>Search: find both cities
+  Search-->>Page: coordinates and time zones
+  Page->>Globe: draw the route
+  Page-->>You: distance, local time and code
+```
+
+## 💻 Use the data in your code
+
+There is one JSON file of cities for each country, plus [a list of them all](https://mapoleo.pages.dev/data/index.json).
+
+```python
+import requests
+
+data = requests.get("https://mapoleo.pages.dev/data/AE.json", timeout=10).json()
+print(data["cities"][0])
+```
+
+The page shows the same request in curl, Python, JavaScript, Java, C#, C, C++, Go, PHP, Ruby, Kotlin and Swift.
+
+## 📁 What's in this repository
+
+| Folder | What it holds |
+|---|---|
+| `site/` | The website: page, styles, scripts, fonts, city data |
+| `site/data/` | One JSON file for each country |
+| `docs/` | Pictures for this README |
+| `open_meteo_api/`, `system/`, `tests/` | The command-line tool and its tests |
+
+## 🚀 Run and publish
+
+**On your computer**
+
+```sh
+python -m http.server 8000 --directory site
+```
+
+Then open <http://localhost:8000>.
+
+**Online:** in Cloudflare, upload the contents of `site/` to the `mapoleo` Pages project.
+
+## ⌨️ Command-line tool
+
+A small Python 3.7+ tool that looks up places in the United States with the [Open-Meteo](https://open-meteo.com/) Geocoding API. It needs no key and is free for non-commercial use.
+
+```sh
+pip install -r requirements.txt
+python geolocation_utility.py --locations Madison, WI 10001
+pytest
+```
+
 ```json
 {"name": "Madison", "lat": 43.0731, "lon": -89.4012, "state": "Wisconsin"}
 {"zip": "10001", "lat": 40.7128, "lon": -74.0060, "city": "New York"}
 ```
 
-## Running Tests
-1. **Ensure dependencies are installed** (see Installation section).
-2. **Run tests from the core project folder using pytest:**
-   ```sh
-   pytest
-   ```
+For a ZIP code, it returns the coordinates of its city.
 
-## Notes
-- This utility only supports locations within the United States.
-- It uses the [Open-Meteo](https://open-meteo.com/) Geocoding API, which needs no key and is free for non-commercial use.
-- For a ZIP code, it returns the coordinates of its city.
+## ⚠️ Good to know
 
-## License
-This project is open-source and available under the MIT License.
+- The website finds cities and towns of 15,000 people or more. It does not find postal codes or small places.
+- This is a free, non-commercial test version.
 
+## 📜 Credits and license
+
+- City data: [GeoNames](https://www.geonames.org/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Fonts: Plus Jakarta Sans and JetBrains Mono, SIL Open Font License (see `site/fonts/`)
+- This project is open-source and available under the MIT License.

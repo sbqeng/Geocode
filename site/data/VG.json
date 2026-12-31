@@ -1,0 +1,7 @@
+{
+"country": "VG",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Road Town", "state": null, "lat": 18.4269, "lon": -64.6208, "timezone": "America/Tortola"}
+]
+}

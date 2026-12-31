@@ -1,0 +1,8 @@
+{
+"country": "TC",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Providenciales", "state": null, "lat": 21.7825, "lon": -72.2521, "timezone": "America/Grand_Turk"},
+{"name": "Cockburn Town", "state": null, "lat": 21.4612, "lon": -71.1419, "timezone": "America/Grand_Turk"}
+]
+}

@@ -1,0 +1,7 @@
+{
+"country": "FK",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Stanley", "state": null, "lat": -51.6938, "lon": -57.857, "timezone": "Atlantic/Stanley"}
+]
+}

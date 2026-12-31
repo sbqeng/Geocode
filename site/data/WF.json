@@ -1,0 +1,7 @@
+{
+"country": "WF",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Mata-Utu", "state": null, "lat": -13.2816, "lon": -176.1745, "timezone": "Pacific/Wallis"}
+]
+}

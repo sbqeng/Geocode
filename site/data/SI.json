@@ -1,0 +1,15 @@
+{
+"country": "SI",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Ljubljana", "state": null, "lat": 46.0511, "lon": 14.5051, "timezone": "Europe/Ljubljana"},
+{"name": "Maribor", "state": null, "lat": 46.5558, "lon": 15.6459, "timezone": "Europe/Ljubljana"},
+{"name": "Celje", "state": null, "lat": 46.2309, "lon": 15.2604, "timezone": "Europe/Ljubljana"},
+{"name": "Kranj", "state": null, "lat": 46.2389, "lon": 14.3556, "timezone": "Europe/Ljubljana"},
+{"name": "Koper", "state": null, "lat": 45.5482, "lon": 13.7296, "timezone": "Europe/Ljubljana"},
+{"name": "Novo Mesto", "state": null, "lat": 45.804, "lon": 15.1689, "timezone": "Europe/Ljubljana"},
+{"name": "Velenje", "state": null, "lat": 46.3572, "lon": 15.1128, "timezone": "Europe/Ljubljana"},
+{"name": "Ptuj", "state": null, "lat": 46.4201, "lon": 15.8702, "timezone": "Europe/Ljubljana"},
+{"name": "Trbovlje", "state": null, "lat": 46.1541, "lon": 15.0518, "timezone": "Europe/Ljubljana"}
+]
+}

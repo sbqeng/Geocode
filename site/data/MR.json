@@ -1,0 +1,32 @@
+{
+"country": "MR",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Nouakchott", "state": null, "lat": 18.0858, "lon": -15.9785, "timezone": "Africa/Nouakchott"},
+{"name": "Nouadhibou", "state": null, "lat": 20.9419, "lon": -17.0384, "timezone": "Africa/Nouakchott"},
+{"name": "Kiffa", "state": null, "lat": 16.6207, "lon": -11.4021, "timezone": "Africa/Nouakchott"},
+{"name": "Dar Naim", "state": null, "lat": 18.1081, "lon": -15.9267, "timezone": "Africa/Nouakchott"},
+{"name": "Néma", "state": null, "lat": 16.617, "lon": -7.2565, "timezone": "Africa/Nouakchott"},
+{"name": "Mbera", "state": null, "lat": 15.8561, "lon": -5.7907, "timezone": "Africa/Nouakchott"},
+{"name": "Ksar", "state": null, "lat": 18.0995, "lon": -15.9574, "timezone": "Africa/Nouakchott"},
+{"name": "Kaédi", "state": null, "lat": 16.1507, "lon": -13.5058, "timezone": "Africa/Nouakchott"},
+{"name": "Zouérat", "state": null, "lat": 22.7354, "lon": -12.4713, "timezone": "Africa/Nouakchott"},
+{"name": "Tevragh Zeina", "state": null, "lat": 18.0989, "lon": -15.9885, "timezone": "Africa/Nouakchott"},
+{"name": "Bougadoum", "state": null, "lat": 15.867, "lon": -7.3692, "timezone": "Africa/Nouakchott"},
+{"name": "Sélibaby", "state": null, "lat": 15.1585, "lon": -12.1843, "timezone": "Africa/Nouakchott"},
+{"name": "Atar", "state": null, "lat": 20.5188, "lon": -13.0464, "timezone": "Africa/Nouakchott"},
+{"name": "Ayoun El Atrous", "state": null, "lat": 16.6614, "lon": -9.6149, "timezone": "Africa/Nouakchott"},
+{"name": "Guerou", "state": null, "lat": 17.0775, "lon": -12.0387, "timezone": "Africa/Nouakchott"},
+{"name": "Boutilimitt", "state": null, "lat": 17.5458, "lon": -14.6978, "timezone": "Africa/Nouakchott"},
+{"name": "El ’Ayoûn", "state": null, "lat": 15.5579, "lon": -11.18, "timezone": "Africa/Nouakchott"},
+{"name": "Tékane", "state": null, "lat": 16.6017, "lon": -15.3487, "timezone": "Africa/Nouakchott"},
+{"name": "Bogué", "state": null, "lat": 16.5915, "lon": -14.2631, "timezone": "Africa/Nouakchott"},
+{"name": "Aleg", "state": null, "lat": 17.0531, "lon": -13.9131, "timezone": "Africa/Nouakchott"},
+{"name": "Tembedgha", "state": null, "lat": 16.2414, "lon": -8.1732, "timezone": "Africa/Nouakchott"},
+{"name": "Rosso", "state": null, "lat": 16.5138, "lon": -15.805, "timezone": "Africa/Nouakchott"},
+{"name": "Akjoujt", "state": null, "lat": 19.7416, "lon": -14.3853, "timezone": "Africa/Nouakchott"},
+{"name": "Ṭinṭâne", "state": null, "lat": 16.3946, "lon": -10.1737, "timezone": "Africa/Nouakchott"},
+{"name": "Elghabra", "state": null, "lat": 16.6471, "lon": -12.6711, "timezone": "Africa/Nouakchott"},
+{"name": "Magṭa‘ Laḥjar", "state": null, "lat": 17.506, "lon": -13.0927, "timezone": "Africa/Nouakchott"}
+]
+}

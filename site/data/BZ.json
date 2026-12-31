@@ -1,0 +1,11 @@
+{
+"country": "BZ",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Belize City", "state": null, "lat": 17.4995, "lon": -88.1976, "timezone": "America/Belize"},
+{"name": "San Ignacio", "state": null, "lat": 17.1588, "lon": -89.0696, "timezone": "America/Belize"},
+{"name": "San Pedro", "state": null, "lat": 17.916, "lon": -87.9659, "timezone": "America/Belize"},
+{"name": "Orange Walk", "state": null, "lat": 18.0812, "lon": -88.5633, "timezone": "America/Belize"},
+{"name": "Belmopan", "state": null, "lat": 17.2538, "lon": -88.764, "timezone": "America/Belize"}
+]
+}

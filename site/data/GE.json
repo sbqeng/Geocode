@@ -1,0 +1,23 @@
+{
+"country": "GE",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Tbilisi", "state": null, "lat": 41.6914, "lon": 44.8341, "timezone": "Asia/Tbilisi"},
+{"name": "Batumi", "state": null, "lat": 41.6408, "lon": 41.6306, "timezone": "Asia/Tbilisi"},
+{"name": "Kutaisi", "state": null, "lat": 42.2679, "lon": 42.6946, "timezone": "Asia/Tbilisi"},
+{"name": "Rustavi", "state": null, "lat": 41.5627, "lon": 44.9787, "timezone": "Asia/Tbilisi"},
+{"name": "Sokhumi", "state": null, "lat": 43.007, "lon": 40.9893, "timezone": "Europe/Moscow"},
+{"name": "Gori", "state": null, "lat": 41.9853, "lon": 44.1129, "timezone": "Asia/Tbilisi"},
+{"name": "Poti", "state": null, "lat": 42.1427, "lon": 41.6738, "timezone": "Asia/Tbilisi"},
+{"name": "Zugdidi", "state": null, "lat": 42.5084, "lon": 41.868, "timezone": "Asia/Tbilisi"},
+{"name": "Ts’khinvali", "state": null, "lat": 42.2276, "lon": 43.9686, "timezone": "Asia/Tbilisi"},
+{"name": "Stantsiya Novyy Afon", "state": null, "lat": 43.0806, "lon": 40.8383, "timezone": "Asia/Tbilisi"},
+{"name": "Marneuli", "state": null, "lat": 41.4876, "lon": 44.7985, "timezone": "Asia/Tbilisi"},
+{"name": "Khashuri", "state": null, "lat": 41.9973, "lon": 43.599, "timezone": "Asia/Tbilisi"},
+{"name": "Samtredia", "state": null, "lat": 42.1537, "lon": 42.3352, "timezone": "Asia/Tbilisi"},
+{"name": "Zestaponi", "state": null, "lat": 42.1075, "lon": 43.0329, "timezone": "Asia/Tbilisi"},
+{"name": "Telavi", "state": null, "lat": 41.9196, "lon": 45.47, "timezone": "Asia/Tbilisi"},
+{"name": "Kobuleti", "state": null, "lat": 41.8328, "lon": 41.7782, "timezone": "Asia/Tbilisi"},
+{"name": "Akhaltsikhe", "state": null, "lat": 41.6395, "lon": 42.986, "timezone": "Asia/Tbilisi"}
+]
+}

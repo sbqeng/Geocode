@@ -1,0 +1,20 @@
+{
+"country": "TT",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Chaguanas", "state": null, "lat": 10.5167, "lon": -61.4167, "timezone": "America/Port_of_Spain"},
+{"name": "Mon Repos", "state": null, "lat": 10.2798, "lon": -61.4459, "timezone": "America/Port_of_Spain"},
+{"name": "San Fernando", "state": null, "lat": 10.2797, "lon": -61.4684, "timezone": "America/Port_of_Spain"},
+{"name": "Port of Spain", "state": null, "lat": 10.6667, "lon": -61.5189, "timezone": "America/Port_of_Spain"},
+{"name": "Rio Claro", "state": null, "lat": 10.3059, "lon": -61.1756, "timezone": "America/Port_of_Spain"},
+{"name": "Arima", "state": null, "lat": 10.6374, "lon": -61.2823, "timezone": "America/Port_of_Spain"},
+{"name": "Marabella", "state": null, "lat": 10.3062, "lon": -61.4467, "timezone": "America/Port_of_Spain"},
+{"name": "Diego Martin", "state": null, "lat": 10.7208, "lon": -61.5662, "timezone": "America/Port_of_Spain"},
+{"name": "Laventille", "state": null, "lat": 10.6492, "lon": -61.4989, "timezone": "America/Port_of_Spain"},
+{"name": "Point Fortin", "state": null, "lat": 10.1741, "lon": -61.6841, "timezone": "America/Port_of_Spain"},
+{"name": "Tunapuna", "state": null, "lat": 10.6524, "lon": -61.3888, "timezone": "America/Port_of_Spain"},
+{"name": "Scarborough", "state": null, "lat": 11.1823, "lon": -60.7353, "timezone": "America/Port_of_Spain"},
+{"name": "Sangre Grande", "state": null, "lat": 10.587, "lon": -61.1301, "timezone": "America/Port_of_Spain"},
+{"name": "Paradise", "state": null, "lat": 10.653, "lon": -61.363, "timezone": "America/Port_of_Spain"}
+]
+}

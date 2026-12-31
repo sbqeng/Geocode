@@ -1,0 +1,27 @@
+{
+"country": "XK",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Pristina", "state": null, "lat": 42.6727, "lon": 21.1669, "timezone": "Europe/Belgrade"},
+{"name": "Prizren", "state": null, "lat": 42.2139, "lon": 20.7397, "timezone": "Europe/Belgrade"},
+{"name": "Mitrovicë", "state": null, "lat": 42.8833, "lon": 20.8667, "timezone": "Europe/Belgrade"},
+{"name": "Gjakovë", "state": null, "lat": 42.3803, "lon": 20.4308, "timezone": "Europe/Belgrade"},
+{"name": "Suva Reka", "state": null, "lat": 42.3586, "lon": 20.825, "timezone": "Europe/Belgrade"},
+{"name": "Ferizaj", "state": null, "lat": 42.3706, "lon": 21.1553, "timezone": "Europe/Belgrade"},
+{"name": "Glogovac", "state": null, "lat": 42.6283, "lon": 20.8939, "timezone": "Europe/Belgrade"},
+{"name": "Gjilan", "state": null, "lat": 42.4605, "lon": 21.4699, "timezone": "Europe/Belgrade"},
+{"name": "Deçan", "state": null, "lat": 42.5402, "lon": 20.2879, "timezone": "Europe/Belgrade"},
+{"name": "Pejë", "state": null, "lat": 42.6591, "lon": 20.2883, "timezone": "Europe/Belgrade"},
+{"name": "Vitina", "state": null, "lat": 42.3214, "lon": 21.3583, "timezone": "Europe/Belgrade"},
+{"name": "Istok", "state": null, "lat": 42.7808, "lon": 20.4875, "timezone": "Europe/Belgrade"},
+{"name": "Shtime", "state": null, "lat": 42.4331, "lon": 21.0397, "timezone": "Europe/Belgrade"},
+{"name": "Podujeva", "state": null, "lat": 42.9106, "lon": 21.1931, "timezone": "Europe/Belgrade"},
+{"name": "Dragash", "state": null, "lat": 42.0265, "lon": 20.6533, "timezone": "Europe/Belgrade"},
+{"name": "Vushtrri", "state": null, "lat": 42.8231, "lon": 20.9675, "timezone": "Europe/Belgrade"},
+{"name": "Orahovac", "state": null, "lat": 42.3994, "lon": 20.6547, "timezone": "Europe/Belgrade"},
+{"name": "Llazicë", "state": null, "lat": 42.5553, "lon": 20.7633, "timezone": "Europe/Belgrade"},
+{"name": "Leposaviq", "state": null, "lat": 43.1039, "lon": 20.8028, "timezone": "Europe/Belgrade"},
+{"name": "Zvečan", "state": null, "lat": 42.9075, "lon": 20.8403, "timezone": "Europe/Belgrade"},
+{"name": "Kosovo Polje", "state": null, "lat": 42.6639, "lon": 21.0961, "timezone": "Europe/Belgrade"}
+]
+}

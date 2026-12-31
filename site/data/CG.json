@@ -1,0 +1,29 @@
+{
+"country": "CG",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Brazzaville", "state": null, "lat": -4.2661, "lon": 15.2832, "timezone": "Africa/Brazzaville"},
+{"name": "Pointe-Noire", "state": null, "lat": -4.7761, "lon": 11.8635, "timezone": "Africa/Brazzaville"},
+{"name": "Dolisie", "state": null, "lat": -4.1983, "lon": 12.6666, "timezone": "Africa/Brazzaville"},
+{"name": "Nkayi", "state": null, "lat": -4.184, "lon": 13.2859, "timezone": "Africa/Brazzaville"},
+{"name": "Kayes", "state": null, "lat": -4.2049, "lon": 13.2861, "timezone": "Africa/Brazzaville"},
+{"name": "Impfondo", "state": null, "lat": 1.618, "lon": 18.0598, "timezone": "Africa/Brazzaville"},
+{"name": "Ouesso", "state": null, "lat": 1.6136, "lon": 16.0517, "timezone": "Africa/Brazzaville"},
+{"name": "Owando", "state": null, "lat": -0.4819, "lon": 15.8999, "timezone": "Africa/Brazzaville"},
+{"name": "Sibiti", "state": null, "lat": -3.6819, "lon": 13.3498, "timezone": "Africa/Brazzaville"},
+{"name": "Loutété", "state": null, "lat": -4.2961, "lon": 13.8508, "timezone": "Africa/Brazzaville"},
+{"name": "Bouansa", "state": null, "lat": -4.2186, "lon": 13.7617, "timezone": "Africa/Brazzaville"},
+{"name": "Gamboma", "state": null, "lat": -1.8764, "lon": 15.8644, "timezone": "Africa/Brazzaville"},
+{"name": "Loandjili", "state": null, "lat": -4.7561, "lon": 11.8578, "timezone": "Africa/Brazzaville"},
+{"name": "Mossaka", "state": null, "lat": -1.2198, "lon": 16.7992, "timezone": "Africa/Brazzaville"},
+{"name": "Mindouli", "state": null, "lat": 3.1028, "lon": 18.5111, "timezone": "Africa/Brazzaville"},
+{"name": "Oyo", "state": null, "lat": -1.165, "lon": 15.97, "timezone": "Africa/Brazzaville"},
+{"name": "Makoua", "state": null, "lat": 0.0069, "lon": 15.6333, "timezone": "Africa/Brazzaville"},
+{"name": "Loudima", "state": null, "lat": -4.1162, "lon": 13.0676, "timezone": "Africa/Brazzaville"},
+{"name": "Mossendjo", "state": null, "lat": -2.9497, "lon": 12.7042, "timezone": "Africa/Brazzaville"},
+{"name": "Mouyondzi", "state": null, "lat": -3.9944, "lon": 13.9272, "timezone": "Africa/Brazzaville"},
+{"name": "Bétou", "state": null, "lat": 3.055, "lon": 18.5172, "timezone": "Africa/Brazzaville"},
+{"name": "Djambala", "state": null, "lat": -2.5447, "lon": 14.7533, "timezone": "Africa/Brazzaville"},
+{"name": "Pokola", "state": null, "lat": 1.405, "lon": 16.3183, "timezone": "Africa/Brazzaville"}
+]
+}
