@@ -1,0 +1,7 @@
+{
+"country": "TV",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Funafuti", "state": null, "lat": -8.5243, "lon": 179.1942, "timezone": "Pacific/Funafuti"}
+]
+}

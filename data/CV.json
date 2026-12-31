@@ -1,0 +1,10 @@
+{
+"country": "CV",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Praia", "state": null, "lat": 14.9315, "lon": -23.5125, "timezone": "Atlantic/Cape_Verde"},
+{"name": "Mindelo", "state": null, "lat": 16.8901, "lon": -24.9804, "timezone": "Atlantic/Cape_Verde"},
+{"name": "Espargos", "state": null, "lat": 16.7552, "lon": -22.9446, "timezone": "Atlantic/Cape_Verde"},
+{"name": "Assomada", "state": null, "lat": 15.1, "lon": -23.6833, "timezone": "Atlantic/Cape_Verde"}
+]
+}

@@ -1,0 +1,28 @@
+{
+"country": "MD",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Chisinau", "state": null, "lat": 47.009, "lon": 28.8594, "timezone": "Europe/Chisinau"},
+{"name": "Tiraspol", "state": null, "lat": 46.8428, "lon": 29.6284, "timezone": "Europe/Chisinau"},
+{"name": "Bălţi", "state": null, "lat": 47.7629, "lon": 27.9285, "timezone": "Europe/Chisinau"},
+{"name": "Bender", "state": null, "lat": 46.8316, "lon": 29.4767, "timezone": "Europe/Chisinau"},
+{"name": "Rîbniţa", "state": null, "lat": 47.7682, "lon": 29.01, "timezone": "Europe/Chisinau"},
+{"name": "Cahul", "state": null, "lat": 45.9046, "lon": 28.1952, "timezone": "Europe/Chisinau"},
+{"name": "Ungheni", "state": null, "lat": 47.2102, "lon": 27.8001, "timezone": "Europe/Chisinau"},
+{"name": "Soroca", "state": null, "lat": 48.1566, "lon": 28.2849, "timezone": "Europe/Chisinau"},
+{"name": "Durleşti", "state": null, "lat": 47.0216, "lon": 28.763, "timezone": "Europe/Chisinau"},
+{"name": "Orhei", "state": null, "lat": 47.385, "lon": 28.8254, "timezone": "Europe/Chisinau"},
+{"name": "Dubăsari", "state": null, "lat": 47.2656, "lon": 29.1667, "timezone": "Europe/Chisinau"},
+{"name": "Comrat", "state": null, "lat": 46.2949, "lon": 28.6571, "timezone": "Europe/Chisinau"},
+{"name": "Edineţ", "state": null, "lat": 48.1732, "lon": 27.3008, "timezone": "Europe/Chisinau"},
+{"name": "Ceadîr-Lunga", "state": null, "lat": 46.0617, "lon": 28.8308, "timezone": "Europe/Chisinau"},
+{"name": "Căuşeni", "state": null, "lat": 46.6374, "lon": 29.4109, "timezone": "Europe/Chisinau"},
+{"name": "Strășeni", "state": null, "lat": 47.1422, "lon": 28.6077, "timezone": "Europe/Chisinau"},
+{"name": "Hînceşti", "state": null, "lat": 46.8309, "lon": 28.59, "timezone": "Europe/Chisinau"},
+{"name": "Floreşti", "state": null, "lat": 47.8917, "lon": 28.2934, "timezone": "Europe/Chisinau"},
+{"name": "Drochia", "state": null, "lat": 48.0369, "lon": 27.8124, "timezone": "Europe/Chisinau"},
+{"name": "Codru", "state": null, "lat": 46.9765, "lon": 28.819, "timezone": "Europe/Chisinau"},
+{"name": "Bilicenii Vechi", "state": null, "lat": 47.6558, "lon": 28.0473, "timezone": "Europe/Chisinau"},
+{"name": "Slobozia", "state": null, "lat": 46.7293, "lon": 29.7045, "timezone": "Europe/Chisinau"}
+]
+}

@@ -1,0 +1,7 @@
+{
+"country": "BM",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Hamilton", "state": null, "lat": 32.2949, "lon": -64.783, "timezone": "Atlantic/Bermuda"}
+]
+}

@@ -1,0 +1,31 @@
+{
+"country": "AL",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Tirana", "state": null, "lat": 41.3274, "lon": 19.8187, "timezone": "Europe/Tirane"},
+{"name": "Durrës", "state": null, "lat": 41.3235, "lon": 19.4547, "timezone": "Europe/Tirane"},
+{"name": "Vlorë", "state": null, "lat": 40.4696, "lon": 19.4838, "timezone": "Europe/Tirane"},
+{"name": "Elbasan", "state": null, "lat": 41.1114, "lon": 20.0822, "timezone": "Europe/Tirane"},
+{"name": "Shkodër", "state": null, "lat": 42.0683, "lon": 19.5126, "timezone": "Europe/Tirane"},
+{"name": "Lushnjë", "state": null, "lat": 40.9419, "lon": 19.705, "timezone": "Europe/Tirane"},
+{"name": "Berat", "state": null, "lat": 40.7058, "lon": 19.9522, "timezone": "Europe/Tirane"},
+{"name": "Fier-Çifçi", "state": null, "lat": 40.7167, "lon": 19.5667, "timezone": "Europe/Tirane"},
+{"name": "Korçë", "state": null, "lat": 40.6186, "lon": 20.7808, "timezone": "Europe/Tirane"},
+{"name": "Fier", "state": null, "lat": 40.7251, "lon": 19.5582, "timezone": "Europe/Tirane"},
+{"name": "Krujë", "state": null, "lat": 41.5092, "lon": 19.7928, "timezone": "Europe/Tirane"},
+{"name": "Pogradec", "state": null, "lat": 40.9025, "lon": 20.6525, "timezone": "Europe/Tirane"},
+{"name": "Kukës", "state": null, "lat": 42.0769, "lon": 20.4219, "timezone": "Europe/Tirane"},
+{"name": "Kuçovë", "state": null, "lat": 40.8003, "lon": 19.9167, "timezone": "Europe/Tirane"},
+{"name": "Kavajë", "state": null, "lat": 41.1856, "lon": 19.5569, "timezone": "Europe/Tirane"},
+{"name": "Bulqizë", "state": null, "lat": 41.4917, "lon": 20.2219, "timezone": "Europe/Tirane"},
+{"name": "Gjirokastër", "state": null, "lat": 40.0758, "lon": 20.1389, "timezone": "Europe/Tirane"},
+{"name": "Librazhd", "state": null, "lat": 41.1794, "lon": 20.315, "timezone": "Europe/Tirane"},
+{"name": "Patos Fshat", "state": null, "lat": 40.6428, "lon": 19.6508, "timezone": "Europe/Tirane"},
+{"name": "Sarandë", "state": null, "lat": 39.8753, "lon": 20.0048, "timezone": "Europe/Tirane"},
+{"name": "Rrashbull", "state": null, "lat": 41.3228, "lon": 19.5103, "timezone": "Europe/Tirane"},
+{"name": "Lezhë", "state": null, "lat": 41.7836, "lon": 19.6436, "timezone": "Europe/Tirane"},
+{"name": "Fushë-Krujë", "state": null, "lat": 41.4783, "lon": 19.7178, "timezone": "Europe/Tirane"},
+{"name": "Peqin", "state": null, "lat": 41.0461, "lon": 19.7511, "timezone": "Europe/Tirane"},
+{"name": "Patos", "state": null, "lat": 40.6833, "lon": 19.6194, "timezone": "Europe/Tirane"}
+]
+}

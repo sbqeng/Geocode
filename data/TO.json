@@ -1,0 +1,7 @@
+{
+"country": "TO",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Nuku‘alofa", "state": null, "lat": -21.1368, "lon": -175.2011, "timezone": "Pacific/Tongatapu"}
+]
+}

@@ -1,0 +1,7 @@
+{
+"country": "CK",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Avarua", "state": null, "lat": -21.2075, "lon": -159.7755, "timezone": "Pacific/Rarotonga"}
+]
+}

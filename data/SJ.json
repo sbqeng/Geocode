@@ -1,0 +1,7 @@
+{
+"country": "SJ",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Longyearbyen", "state": null, "lat": 78.2233, "lon": 15.6469, "timezone": "Arctic/Longyearbyen"}
+]
+}

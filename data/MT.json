@@ -1,0 +1,13 @@
+{
+"country": "MT",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "San Pawl il-Baħar", "state": null, "lat": 35.9506, "lon": 14.4156, "timezone": "Europe/Malta"},
+{"name": "Birkirkara", "state": null, "lat": 35.8971, "lon": 14.4611, "timezone": "Europe/Malta"},
+{"name": "Mosta", "state": null, "lat": 35.9094, "lon": 14.4257, "timezone": "Europe/Malta"},
+{"name": "Sliema", "state": null, "lat": 35.9125, "lon": 14.5017, "timezone": "Europe/Malta"},
+{"name": "Qormi", "state": null, "lat": 35.876, "lon": 14.472, "timezone": "Europe/Malta"},
+{"name": "Żabbar", "state": null, "lat": 35.8769, "lon": 14.5359, "timezone": "Europe/Malta"},
+{"name": "Valletta", "state": null, "lat": 35.8997, "lon": 14.5148, "timezone": "Europe/Malta"}
+]
+}

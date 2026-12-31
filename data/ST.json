@@ -1,0 +1,7 @@
+{
+"country": "ST",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "São Tomé", "state": null, "lat": 0.3376, "lon": 6.7299, "timezone": "Africa/Sao_Tome"}
+]
+}

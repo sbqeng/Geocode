@@ -1,0 +1,7 @@
+{
+"country": "GS",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Grytviken", "state": null, "lat": -54.2811, "lon": -36.5092, "timezone": "Atlantic/South_Georgia"}
+]
+}

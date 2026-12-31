@@ -1,0 +1,14 @@
+{
+"country": "BN",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Bandar Seri Begawan", "state": null, "lat": 4.8903, "lon": 114.9401, "timezone": "Asia/Brunei"},
+{"name": "Sengkurong", "state": null, "lat": 4.8833, "lon": 114.8333, "timezone": "Asia/Brunei"},
+{"name": "Mentiri", "state": null, "lat": 4.9706, "lon": 115.0208, "timezone": "Asia/Brunei"},
+{"name": "Kuala Belait", "state": null, "lat": 4.5836, "lon": 114.2312, "timezone": "Asia/Brunei"},
+{"name": "Seria", "state": null, "lat": 4.6064, "lon": 114.3248, "timezone": "Asia/Brunei"},
+{"name": "Tutong", "state": null, "lat": 4.8028, "lon": 114.6492, "timezone": "Asia/Brunei"},
+{"name": "Serasa", "state": null, "lat": 5.0176, "lon": 115.058, "timezone": "Asia/Brunei"},
+{"name": "Liang", "state": null, "lat": 4.6775, "lon": 114.4959, "timezone": "Asia/Brunei"}
+]
+}

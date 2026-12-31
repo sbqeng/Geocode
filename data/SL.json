@@ -1,0 +1,20 @@
+{
+"country": "SL",
+"source": "GeoNames (geonames.org), CC BY 4.0",
+"cities": [
+{"name": "Freetown", "state": null, "lat": 8.4871, "lon": -13.2356, "timezone": "Africa/Freetown"},
+{"name": "Kenema", "state": null, "lat": 7.8769, "lon": -11.1903, "timezone": "Africa/Freetown"},
+{"name": "Bo", "state": null, "lat": 7.9647, "lon": -11.7383, "timezone": "Africa/Freetown"},
+{"name": "Koidu", "state": null, "lat": 8.6439, "lon": -10.9714, "timezone": "Africa/Freetown"},
+{"name": "Makeni", "state": null, "lat": 8.886, "lon": -12.0442, "timezone": "Africa/Freetown"},
+{"name": "Waterloo", "state": null, "lat": 8.3389, "lon": -13.0709, "timezone": "Africa/Freetown"},
+{"name": "Port Loko", "state": null, "lat": 8.7661, "lon": -12.787, "timezone": "Africa/Freetown"},
+{"name": "Njala", "state": null, "lat": 8.2323, "lon": -12.0156, "timezone": "Africa/Freetown"},
+{"name": "Lunsar", "state": null, "lat": 8.6844, "lon": -12.535, "timezone": "Africa/Freetown"},
+{"name": "Goderich", "state": null, "lat": 8.4276, "lon": -13.286, "timezone": "Africa/Freetown"},
+{"name": "Kabala", "state": null, "lat": 9.5889, "lon": -11.5526, "timezone": "Africa/Freetown"},
+{"name": "Segbwema", "state": null, "lat": 7.9947, "lon": -10.9502, "timezone": "Africa/Freetown"},
+{"name": "Bumpe", "state": null, "lat": 7.8921, "lon": -11.9054, "timezone": "Africa/Freetown"},
+{"name": "Mile 91", "state": null, "lat": 8.466, "lon": -12.2146, "timezone": "Africa/Freetown"}
+]
+}
