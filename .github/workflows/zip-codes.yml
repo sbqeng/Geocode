@@ -22,11 +22,14 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
 
       - name: Build the list from today's download
         run: |
           curl -sSfL --retry 3 -o "$RUNNER_TEMP/US.zip" https://download.geonames.org/export/zip/US.zip
-          python3 tools/build_zips.py "$RUNNER_TEMP/US.zip"
+          unzip -p "$RUNNER_TEMP/US.zip" US.txt | node tools/build_zips.ts
 
       - name: Open a pull request if it changed
         run: |

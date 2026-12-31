@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { bearing, dms, isDay, km, land, sunDial, tokens } from '../../site/geo.js';
+import { bearing, dms, isDay, km, land, sunDial, tokens } from '../../src/geo.ts';
 
 const london = { lat: 51.5073, lon: -0.1276 };
 const paris = { lat: 48.8566, lon: 2.3522 };

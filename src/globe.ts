@@ -1,8 +1,20 @@
 // The glass globe: a see-through ball of dots that spins to each answer. Drag to spin, click to read a point.
 import { LAND, RAD, isDay, path, sunNow } from './geo.js';
+import type { Pin, Point } from './types.js';
+
+type Glow = [inner: string, outer: string];
+type Look = {
+  ball: [number, string][]; warm: Glow; shadow: Glow; shine: Glow;
+  lit: string; dark: string; far: string; rim: string; arc: string; light: string; pin: string; ink: string;
+};
+export type Theme = 'day' | 'night';
+/** Turns a latitude and longitude into [x, y, depth] on the canvas. */
+type Projector = (lat: number, lon: number, up?: number) => [number, number, number];
+type Size = { c: number; cy: number; R: number };
+type Options = { view: () => { pins: Pin[]; route: boolean }; pick: (lat: number, lon: number) => void };
 
 // Ball stops run from the lit corner to the rim.
-const LOOKS = {
+const LOOKS: Record<Theme, Look> = {
   day: {
     ball: [[0, 'rgba(255,255,255,.85)'], [0.35, 'rgba(176,214,255,.55)'], [0.72, 'rgba(160,130,255,.5)'], [0.93, 'rgba(96,52,232,.62)'], [1, 'rgba(255,170,200,.85)']],
     warm: ['rgba(255,190,150,.75)', 'rgba(255,190,150,0)'], shadow: ['rgba(74,34,212,.42)', 'rgba(74,34,212,0)'], shine: ['rgba(255,255,255,.95)', 'rgba(255,255,255,0)'],
@@ -18,15 +30,16 @@ const FONT = '700 15px "Plus Jakarta Sans", sans-serif';
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 
 /** view() gives { pins, route }; pick(lat, lon) is called on a click. */
-export function createGlobe(canvas, { view, pick }) {
-  const g = canvas.getContext('2d');
+export function createGlobe(canvas: HTMLCanvasElement, { view, pick }: Options) {
+  const g = canvas.getContext('2d')!; // every browser has a 2D canvas
   const rot = { lat: 15, lon: 60 };
-  let look = LOOKS.day, scale = 0, frame = 0, drag = null, time = 0;
+  let look = LOOKS.day, scale = 0, frame = 0, time = 0;
+  let drag: { x: number; y: number; lat: number; lon: number; far: boolean } | null = null;
 
   const size = () => { const c = canvas.clientWidth / 2; return { c, cy: c * 0.96, R: c * 0.8 }; };
   const sway = () => (still.matches || drag ? 0 : 4 * Math.sin(time / 4500));
 
-  function projector() {
+  function projector(): Projector {
     const { c, cy, R } = size(), q = rot.lat * RAD, turn = rot.lon + sway();
     return (lat, lon, up = 1) => {
       const p = lat * RAD, l = (lon - turn) * RAD;
@@ -34,7 +47,7 @@ export function createGlobe(canvas, { view, pick }) {
     };
   }
 
-  function pointAt(px, py) {
+  function pointAt(px: number, py: number): Point | null {
     const { c, cy, R } = size(), x = (px - c) / R, y = (cy - py) / R, d = x * x + y * y;
     if (d > 1) return null;
     const z = Math.sqrt(1 - d), q = rot.lat * RAD;
@@ -43,10 +56,10 @@ export function createGlobe(canvas, { view, pick }) {
     return { lat, lon: ((lon + 180) % 360 + 360) % 360 - 180 };
   }
 
-  const disc = (x, y, r, fill) => { g.fillStyle = fill; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); };
-  const glow = (x, y, r, [inner, outer]) => { const s = g.createRadialGradient(x, y, 0, x, y, r); s.addColorStop(0, inner); s.addColorStop(1, outer); return s; };
+  const disc = (x: number, y: number, r: number, fill: string | CanvasGradient) => { g.fillStyle = fill; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); };
+  const glow = (x: number, y: number, r: number, [inner, outer]: Glow) => { const s = g.createRadialGradient(x, y, 0, x, y, r); s.addColorStop(0, inner); s.addColorStop(1, outer); return s; };
 
-  function drawBall({ c, cy, R }) {
+  function drawBall({ c, cy, R }: Size) {
     g.save();
     g.translate(c, cy + R * 1.13);
     g.scale(1, 0.13);
@@ -58,7 +71,7 @@ export function createGlobe(canvas, { view, pick }) {
     disc(c, cy, R, glow(c + R * 0.45, cy + R * 0.55, R * 0.75, look.warm));
   }
 
-  function drawLand(at, R) {
+  function drawLand(at: Projector, R: number) {
     const sun = sunNow();
     for (const back of [true, false]) {
       for (const [lat, lon] of LAND) {
@@ -72,7 +85,7 @@ export function createGlobe(canvas, { view, pick }) {
     g.globalAlpha = 1;
   }
 
-  function drawShine({ c, cy, R }) {
+  function drawShine({ c, cy, R }: Size) {
     g.save();
     g.translate(c - R * 0.42, cy - R * 0.62);
     g.rotate(-0.62);
@@ -87,10 +100,10 @@ export function createGlobe(canvas, { view, pick }) {
   }
 
   /** The route rises off the globe, with a light travelling along it. */
-  function drawRoute(at, [a, b]) {
+  function drawRoute(at: Projector, [a, b]: Pin[]) {
     const points = path(a, b, 80);
     const line = points.map(([lat, lon], i) => at(lat, lon, 1 + 0.16 * Math.sin(Math.PI * i / (points.length - 1))));
-    const seen = (p) => p[2] > -0.05;
+    const seen = (p: number[]) => p[2] > -0.05;
     g.strokeStyle = look.arc;
     g.lineWidth = 4;
     g.lineCap = 'round';
@@ -108,8 +121,9 @@ export function createGlobe(canvas, { view, pick }) {
     g.globalAlpha = 1;
   }
 
-  function drawPins(at, pins) {
-    const w = canvas.clientWidth, few = pins.length < 3, boxes = [], beat = still.matches ? 0.4 : time / 1800 % 1;
+  function drawPins(at: Projector, pins: Pin[]) {
+    const boxes: [number, number, number][] = [];
+    const w = canvas.clientWidth, few = pins.length < 3, beat = still.matches ? 0.4 : time / 1800 % 1;
     g.font = FONT;
     g.textBaseline = 'middle';
     for (const p of pins) {
@@ -148,10 +162,10 @@ export function createGlobe(canvas, { view, pick }) {
     drawPins(at, pins);
   }
 
-  function spin(p) {
+  function spin(p: Point) {
     cancelAnimationFrame(frame);
     const from = { ...rot }, turn = ((p.lon - from.lon + 540) % 360 + 360) % 360 - 180, tilt = Math.max(-55, Math.min(55, p.lat * 0.8)) - from.lat, t0 = performance.now();
-    const step = (t) => {
+    const step = (t: number) => {
       const k = still.matches ? 1 : Math.min(1, Math.max(0, (t - t0) / 1100)), e = 1 - (1 - k) ** 3;
       rot.lat = from.lat + tilt * e;
       rot.lon = from.lon + turn * e;
@@ -196,5 +210,5 @@ export function createGlobe(canvas, { view, pick }) {
     draw();
   });
 
-  return { draw, spin, setTheme: (name) => { look = LOOKS[name]; draw(); } };
+  return { draw, spin, setTheme: (name: Theme) => { look = LOOKS[name]; draw(); } };
 }

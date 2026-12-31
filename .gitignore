@@ -1,3 +1,5 @@
 node_modules/
 test-results/
 playwright-report/
+# Built from src/ by "npm run build"
+site/*.js
